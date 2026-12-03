@@ -1,303 +1,303 @@
 {
-  "generated_at": "2026-12-01T20:20:17.675642+00:00",
+  "generated_at": "2026-12-03T01:31:13.480956+00:00",
   "source_count": 4,
-  "article_count": 377,
+  "article_count": 393,
   "top_keywords": [
     {
       "keyword": "수출",
-      "score": 220.92
+      "score": 194.28
     },
     {
       "keyword": "금리",
-      "score": 131.28
+      "score": 135.78
+    },
+    {
+      "keyword": "상승",
+      "score": 87.95
     },
     {
       "keyword": "11월",
-      "score": 116.36
-    },
-    {
-      "keyword": "최대",
-      "score": 102.35
+      "score": 77.7
     },
     {
       "keyword": "기준금리",
-      "score": 99.34
+      "score": 62.81
+    },
+    {
+      "keyword": "최대",
+      "score": 56.54
     },
     {
       "keyword": "인상",
-      "score": 91.24
+      "score": 56.27
     },
     {
       "keyword": "달러",
-      "score": 74.91
+      "score": 50.67
+    },
+    {
+      "keyword": "만에",
+      "score": 50.32
+    },
+    {
+      "keyword": "한국경제",
+      "score": 46.6
+    },
+    {
+      "keyword": "내년",
+      "score": 46.31
     },
     {
       "keyword": "연합뉴스",
-      "score": 59.17
-    },
-    {
-      "keyword": "반도체",
-      "score": 58.64
-    },
-    {
-      "keyword": "한은",
-      "score": 55.23
-    },
-    {
-      "keyword": "역대",
-      "score": 49.75
-    },
-    {
-      "keyword": "연합인포맥스",
-      "score": 48.96
+      "score": 44.66
     }
   ],
   "hot_topics": [
     {
       "keyword": "수출",
-      "score": 220.92,
+      "score": 194.28,
       "articles": [
         {
-          "title": "현대차 인도법인, 수출 13.3% 급증에 힘입어 11월 전체 판매 7만 550대 달성 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2RsSW4wbXJvOS1FVE9fVWp3TnBkZ1QyOUxvQ2UxLU5odlREVEU2cVlQXzlTX2pSU3JwTVo5endyTkNpdkZBUG9MSGtPSDFBOE1GNFIxdEpKdjAtbXJnWFUtN2RfMHNORDFLcTRZaUthdTgwaTBGSTRIZTVISkpoZWxoVUFxWkh3?oc=5",
-          "published_at": "2026-12-01T20:04:42+00:00"
+          "title": "한신평 “비은행 신용 안정…기업은 AI·수출·내수 따라 양극화” - 스트레이트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OVFRZOFNPdDhHUnduQ00wNzFBQVFKR3JaSnlQLVdmRlg3dWhjNHBxU2dJenRPa3poaWtFZEh2bGhLdlRLdlNibzl4cTVrMmU2RlBTLW1KZThucmRaT0ozeC1fZW9zcDl1akc1SU12NG5pd0XSAXdBVV95cUxPOHQ1Tl9OWWd3cUd3a0VMaWV6QzMtVE1uYnlHWHM3OWhxNUU4bDFWMnZObElBTnY1Uk1RX3hHN2xpWlptY3NIWW5uTjlvTUZGRkdQYmVzd2lkZkhKWHU3dHpHUzJXX1JkeU1EeWdFVFA2alNINFBlcw?oc=5",
+          "published_at": "2026-12-03T01:18:34+00:00"
         },
         {
-          "title": "한국 수출 1조달러 시대 열었다…반도체 의존도 51.8% '양날의 검' - 지이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11UXRUSXNWaVU2ZzVHbDhKeGk2LU9iVkhVNGw5SnUxNEhwSFFuNWRINUt1amstb0hfazZaWHozZzQzSHh6Wk45NFc3NUFhN0RiUEg3RDFMRFNkM0g5NGZuem0tUEE?oc=5",
-          "published_at": "2026-12-01T19:54:48+00:00"
+          "title": "美 수출 통제 뚫을 우회로 찾았나…中, 엔비디아 PC용 칩 1000만개 주문 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vbm9hNEZpMG1SR2pCdlVCdlBNdXpyV1BKWWpYblY1V1Z5QmQxeG5aOUY2c2lBQmJLSVhKSXF5UjlvSUpGN083d3NXQ3BQdEhzQVNMbi1n?oc=5",
+          "published_at": "2026-12-03T01:11:48+00:00"
         },
         {
-          "title": "中, 첨단로봇 수출 규제 “군사 분야서 활용 우려”… 기술 공급망 통제 강화 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aDNrUHl3Y0E1Uk00SkhpZzhSNFBKUXg1UEQyVTU5Yk82V2hINU55bG5vRU9OVC1tOUxPNGEzTlVEanNQMzZYaThKMHItdUtwTWU0ZXBzdnFqRHAzSUQzTUxVZkxRV0YzQ3drUnRaMUJJTGvSAWZBVV95cUxQTFVPbEw3RDV3WjIzSUFpM2kySzF6N3E1b0lIb1F1b1h4MXFIXzBZMHc5d1VpZHFFaVNBSy0xVEpYUXVrZ3JoMGx2U3ZWb1c0V1NLWVJoWGpwdHhEeUpBRTBkZFRpSkE?oc=5",
-          "published_at": "2026-12-01T19:30:00+00:00"
+          "title": "원자력연, 요르단에 반도체 소재 생산기술 첫 수출 - 에너지안전신문",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6TW52ZzlYMkk4UUo4RGE5cGR0ZkVwQjBLcGtuQnB6NFlvcmFNeC1hSjE2QzBUZ3Y2SW9uMTBoRXI2eEZqOERNdkFma1lJaURWMVpQamJJa0JpRThMbmVfa3VsRFc?oc=5",
+          "published_at": "2026-12-03T01:11:09+00:00"
         },
         {
-          "title": "[한국은 지금] 한국 11월 수출 1천216억 달러 ‘역대 최대’…고령자들, 아픈 상태로 살아가는 기간 늘어나 - VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCOUZEUlFOVWc2THZQb2l2dzM2Y1YzTXNCYWF3eVo5VWhMNGpNdEVDb1Iwel80TUJBTDNRVEYtRmJuWDdKcGppeDVpS3VwOThEdWdGdnpMYXVwUWhuZ1RUV045eEt5RkXSAWpBVV95cUxQX1ZlSmhQQ1BlSDFMMlZNT2N2cjJtdWtxdGRKaHhxLUp6MXl1d2JEamdFS0otZ2pxM2lZd1dTYkhONkZ1RUlLM3o3THJNWkJDb29OYzREd2xOcnFEMGdJeDYzMDlFTGJHcy1R?oc=5",
-          "published_at": "2026-12-01T18:46:07+00:00"
+          "title": "봉화사과 5.4톤 베트남 수출…해외시장 공략 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aUQzRFVyMnd6Y2dfV3RMNWhzclpHOW9sU1E5TmVzSE53TkhTZ2dISFk3Y3RkNlRQNks4ZGhRakg0cTh6U3RmTWduUDNhX2Q3c05XLUk1YXQxUQ?oc=5",
+          "published_at": "2026-12-03T01:01:00+00:00"
         },
         {
-          "title": "엔비디아 CFO \"수출통제·젠슨 황 사태에도 성장 계획 그대로\" - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MRFF4c2QyWUJhUHhpcG1YS21wNXJINElCYlFpRmZlZW1hRzlmYThhTU1wSTA2MkprTlRKNWtnYjZmT3NEVl9WTmQtUWpvdjI1Z2ZWTGtKOVlpUm9i?oc=5",
-          "published_at": "2026-12-01T18:02:00+00:00"
+          "title": "美 의회, 젠슨 황에 “국가안보 위험 의도적 외면”…AI 칩 대중 수출 논란 확산 - 헬로티",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PakFzWlg0SUp1NEZpbGg0aUl1NHN6ZGxzRkZ5Mno2MEw4YzZkMnlJSXI0bEFTMzFlLXU4WDBGQ3U1aEZ0Unh0R2Vxelo3WXdZTk9vOVhaWnJUeFo3RGdn?oc=5",
+          "published_at": "2026-12-03T00:58:58+00:00"
         }
       ]
     },
     {
       "keyword": "금리",
-      "score": 131.28,
+      "score": 135.78,
       "articles": [
         {
-          "title": "미·일 금리 결정 초읽기…달러·엔 160엔 돌파 시험대 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnp1N25TMzc2OU5OekVRUUw4ZFpaRGhOenA0TFpKZnRJZGxPNFRPSlBwdTkxeVBuWDBZTGtmT2VDYmxNMXpFdEVldnFJN000QkY5NW5ucG11QVhnSXBqa3JhUHNEamJPUDg0bEsxNzJCN1kxN0ZJT3kwek5qVEVXYWJRQWFObzdI?oc=5",
-          "published_at": "2026-12-01T20:00:00+00:00"
+          "title": "JP모건 “韓 내년 4.2% 성장…금리 3.75% 전망” - 스트레이트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KUTBjb0RKSUhmdlhmV1R4QXlXV0YyX1ZnbnF6LTRocmgtV3BlbHg0RzZrUGQySHNLbHNHbjFPdklsOUpzT25hYlJJQXI2X3R0Rjd1cWc3V3JKZDBHakNpQ2w0TGJLYVk0V182d1dwMk42bkHSAXdBVV95cUxNNWhnZl9BM1BSLTlUWEUwd3RHbmFEZXBpeXFlNzFkSWJrcTRmRWp5RHVfVzA4OHI4dElVSWFfWEdHVFlEUk9mRGtZcWpkMXlCR0h4bkJvMVVCdV90aEMwbEJyZldLWVlUWElIVEhuSVVEVGw4M3N1Zw?oc=5",
+          "published_at": "2026-12-03T01:25:14+00:00"
         },
         {
-          "title": "\"대출 때문에 연초에 이사하려 했는데\"…치솟는 금리에 속타는 차주들 - 노컷뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YTzRCdk84OElJOTNoV25SZVdoWWFaUTVaYzl4TEpoSXV2d2loR0JYUWIteVlKRTV5bVJReEdDV2dzZ08xMDVMYWdZWHF6VHV0aEE?oc=5",
-          "published_at": "2026-12-01T20:00:00+00:00"
+          "title": "[중국 특징주] 中 증권사 \"2027년 귀금속 가격 반등, 금리 전환점이 관건\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Gd3VvRjVmS2dQX2hHdC1PUTBBRzg5TGxlemVTaDBvY2RNTVh2dm5TSUhSQnFsWkNOb1I5b1F3S0xRVHpHOEJzTDdTelRBT3daZHlGNE1qU0ZOazlX?oc=5",
+          "published_at": "2026-12-03T01:24:00+00:00"
         },
         {
-          "title": "유로존 물가 3.7%로 둔화…ECB, 12월 추가 금리 인상 가능성 - 지이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ySmJmT0NPSDUzZDRIbDRQdzhQcDRvb09JMzczZWstNTdQQjBNblFWTXlUbERQZmh3NFYtdkY1aFBmWmt4OFJPeHhXYXlWZURwNEZqeEpGeEFTWHJrN3dJa244SjY?oc=5",
-          "published_at": "2026-12-01T19:40:36+00:00"
+          "title": "자영업자 대출 68%가 변동금리…금리 0.25%p 오르면 이자 1.9조 원 늘어 - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RNTFBMmFBZ3QxSlA5RERMaEpnTXMyenJhZFlhTENwTmwwby1Hb2lTbUZDUUZqS1dqMmFNMTlrNXNQZVIzTTBtdXhlUmJhZ3lrTGxkci05Z281ZGZBamQ2WmRqNUpQcHhJT2Y4dU12TGhDM0JqRUHSAWZBVV95cUxPQUJGR0xZdllCalpnT1pScjdreUtFdk5fUkdzdEJKM0xJeE1lUGtobVZhSWtwbW5leHBBTE5XV3NKM1ItLWdQVXlsUXZlLXpqVi1QaFV6SXN5V2lnaVk4cm5iOWx5bEE?oc=5",
+          "published_at": "2026-12-03T01:14:35+00:00"
         },
         {
-          "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈 - 제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40b0xrcnFwd0oyZElkbl9kRk9ldlFCUGNoOG1BWlFKdWh1MnlpMDZ6RTFDQmtSSjZwTjljZkpUOURtS3ZXdXFoN25aUmk2R2pyZ05PT3Nuc1JzX1dlNDlvVFVnRU9HQQ?oc=5",
-          "published_at": "2026-12-01T19:40:34+00:00"
+          "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\" - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WY05DaWlEaTFDQ291dDdLNW9wdkNFNjBmRmg3b3RTbU83WWFzdVlqSDU5akJ5VkFBRGxJel9zcS1BZWlYY1pnMEZ5b3dsU3IwamVQT0pQb0tYdw?oc=5",
+          "published_at": "2026-12-03T01:08:24+00:00"
         },
         {
-          "title": "\"금리인상 신중해야…물가상승 원인부터 점검하자\"[만났습니다] - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWi0xX3JsTWhmdGZ3Nlh5M0JKY05ManNyREFXLXlYQWJ4QWhMZnpPZnEyZThMMThhVzRiVVRsNFU2VVM4TDZIVGJ6YjAzbWo3b3p4eUg4a0czZHVBQjlBcXhEejBMOFRJNG5FMVhLS3ZYV3p0TmFkdk9GaFhqZUo2Rw?oc=5",
-          "published_at": "2026-12-01T19:10:03+00:00"
+          "title": "한양증권, 매도증권 담보융자 금리 연 9.0%→4.9% 인하 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjS201UVJpZ2l5c29xbUo3NUtwRk5ybjdCQTdCQzVUNlRyNW9pYWtxQ0VMTGdSelpOb2J3M29DRHBwVWZieGd2QkRuWnBrd0Q3S0w4MzViLWNZSHZs?oc=5",
+          "published_at": "2026-12-03T01:07:00+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "상승",
+      "score": 87.95,
+      "articles": [
+        {
+          "title": "호르무즈 해협 충돌 격화에 유가 3거래일 연속 상승…공급 차질 우려 확대 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00VUZha2M4QkFWSWRMU25Oc01CaThIM2lqU1ppT2JFT21hdVU2ZHdVX3Y5bW1jU29xOHl2TDgyazNhUXhHMU5BZFJUdFpWdUNIWlpHRnFBRm82U1BEZ3BNRXQxdXFsbjJUQjR3U1hfOA?oc=5",
+          "published_at": "2026-12-03T01:10:00+00:00"
+        },
+        {
+          "title": "국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승 - 시사뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yZl9UeGV4LW9vNllUa01tYjBRTG9uZDduRWEwam1NTHdTLV9OLXQ5ZW9Rd2Rqc3libUpuUHJYQTNlRl9ydElFelUxMjRfQ1REZU9zNlpSWGlwSTc1dFcxdXQzTQ?oc=5",
+          "published_at": "2026-12-03T01:08:44+00:00"
+        },
+        {
+          "title": "[경제포커스] 11월 소비자물가, 대구 2.4%·경북 3.0% 상승 - 포커스데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BVFQxTF9aRVpNNlgtX1NSWjBNaXdVRTFmS3dEM3pReFVrMENEOWxvYTcyenpIa1BORWVQQlR6OTJyYmx5dVVzT0JzcHZ4bHZpZC1GZ2d2YVg4Y25aU01jZk9GSVBFdw?oc=5",
+          "published_at": "2026-12-03T00:53:20+00:00"
+        },
+        {
+          "title": "반도체 규제 우려에 유가 상승까지...나스닥 0.45%↓ [뉴욕증시] - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnak5RalcyTlpsYlotVkgxSURGeExDM2tOOWJEdjdoZmhkYVZ4OXNWT0ZEZm51UzhJTmhiY29Ebk5zMHRRTmpBbFhEMlpQRl8xTHVxblJBUnl2UTdNaHhYVkVKaGI?oc=5",
+          "published_at": "2026-12-03T00:49:10+00:00"
+        },
+        {
+          "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어 - 조세일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IUGFEYkZTWDZFaDJRcWh3aTE1T0tGand3S1ltYTFydDFudjdLSUx5VWNUV09MRUdJc2lnU3B6QXc2MjhrdWItazZCYzNUdUhqVVBZLXJuaU9wVTVFRVFxVmtqa3F2U2F6aGJTRTNEdWVwZExH?oc=5",
+          "published_at": "2026-12-03T00:10:00+00:00"
         }
       ]
     },
     {
       "keyword": "11월",
-      "score": 116.36,
+      "score": 77.7,
       "articles": [
         {
-          "title": "현대차 인도법인, 수출 13.3% 급증에 힘입어 11월 전체 판매 7만 550대 달성 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2RsSW4wbXJvOS1FVE9fVWp3TnBkZ1QyOUxvQ2UxLU5odlREVEU2cVlQXzlTX2pSU3JwTVo5endyTkNpdkZBUG9MSGtPSDFBOE1GNFIxdEpKdjAtbXJnWFUtN2RfMHNORDFLcTRZaUthdTgwaTBGSTRIZTVISkpoZWxoVUFxWkh3?oc=5",
-          "published_at": "2026-12-01T20:04:42+00:00"
+          "title": "경상원, 소상공인 경제 이슈 브리프 11월호 발간 「런치플레이션이 바꾼 점심 풍경…직장인의 식비 부담과 골목식당의 경영 고민」 - 포천신문",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ndV8yRmMxR1lXOWVmaWM2Z0ZtRkh5TnFDT0FkLXBzR3F4WXhPa1RUT3ZZUE1XVU12Ny1LSnZQS1FrMmF0enIzYjhZakpVbHc?oc=5",
+          "published_at": "2026-12-03T01:24:50+00:00"
         },
         {
-          "title": "[한국은 지금] 한국 11월 수출 1천216억 달러 ‘역대 최대’…고령자들, 아픈 상태로 살아가는 기간 늘어나 - VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCOUZEUlFOVWc2THZQb2l2dzM2Y1YzTXNCYWF3eVo5VWhMNGpNdEVDb1Iwel80TUJBTDNRVEYtRmJuWDdKcGppeDVpS3VwOThEdWdGdnpMYXVwUWhuZ1RUV045eEt5RkXSAWpBVV95cUxQX1ZlSmhQQ1BlSDFMMlZNT2N2cjJtdWtxdGRKaHhxLUp6MXl1d2JEamdFS0otZ2pxM2lZd1dTYkhONkZ1RUlLM3o3THJNWkJDb29OYzREd2xOcnFEMGdJeDYzMDlFTGJHcy1R?oc=5",
-          "published_at": "2026-12-01T18:46:07+00:00"
+          "title": "[경제포커스] 11월 소비자물가, 대구 2.4%·경북 3.0% 상승 - 포커스데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BVFQxTF9aRVpNNlgtX1NSWjBNaXdVRTFmS3dEM3pReFVrMENEOWxvYTcyenpIa1BORWVQQlR6OTJyYmx5dVVzT0JzcHZ4bHZpZC1GZ2d2YVg4Y25aU01jZk9GSVBFdw?oc=5",
+          "published_at": "2026-12-03T00:53:20+00:00"
         },
         {
-          "title": "[무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5",
-          "published_at": "2026-12-01T15:53:08+00:00"
+          "title": "\"11월 주가하락, AI성장 구조적 붕괴아냐…금리·유동성에 주목해야\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zdzhYWEhETk9vWTFVN25scGEwTmRwQURXNnhkamp2ZGM4V2ZqQmtLejV6R2d5LXgwMjBZVURBVWJyaEsyVEpsZzJTOEZSTlhRdTRFbkpqUUtRVFXSAWBBVV95cUxPNnF4U29HYjluMm94M3ZZNVh6dzdUc1RkZHZPNWM4X2ZBeFJ0NTFDUHZfV2txbWdPVlZhUnVRakNaYm1qS1ljeDRJeXQwMlBmNm9mRk5icGVuZ0N6M0RUUTU?oc=5",
+          "published_at": "2026-12-03T00:43:26+00:00"
         },
         {
-          "title": "11월 수출 1216억 달러⋯ 또 月 최고치 - 국민일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Vi03QVhzbk8xSGltTmtJdDRLNVZsVWFNWlYybXcyWU1RTUVzR2FUcG1vajRRYXdoQUtPTmYycjJiMktYY01VbWVwRTVoNE5KXzByWGZtY1U?oc=5",
-          "published_at": "2026-12-01T15:42:00+00:00"
+          "title": "NH-Amundi운용 “11월 급락장, AI 붕괴 아닌 금리·레버리지 재조정” - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVBVNllKdUVjLXpXcFRmSEh4N1doMWlqZFdDTXQ5QV8wdnh2SVAwNkRaZURaS2xfdnFKRDRwdzItemVZVGV4R1ZURjZxdExOT3FsSDI5UkhKS0dVNHREcVd0LWlmeG5sLU9fYkFUdi0wTVpLZ2J0Qm1oLU1KTGFpVmlKVk5uYlh4?oc=5",
+          "published_at": "2026-12-03T00:34:09+00:00"
         },
         {
-          "title": "수출 11월 더 날았다, 1216억달러 사상최대 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tOXJtX3k5MzRnZlVDTGpZalc0VDB3ZDBiN1pWQjlYR1NXaHVJMWNnU2FLVFVnQ05fTWJzcVExSnNWLXBCN3BGQW03bnU5bldHTGpYMXRrSkY1WlkwQVd5bEc2eDU3RkpMdEtxS3VOOFcydmVQcXfSAWZBVV95cUxQVlVpSEhFRlI1MXJnRXlxUUFabEVsVm1LRFNaNVJUUnRnRG5YSXk0ajh1cGhTYUs1bkg4MTFIaDBydUk1SzM3UFhuN2o0NTB3cklELWE3LUFma3JqVC1tMnQ1d09FNlE?oc=5",
-          "published_at": "2026-12-01T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "최대",
-      "score": 102.35,
-      "articles": [
-        {
-          "title": "[한국은 지금] 한국 11월 수출 1천216억 달러 ‘역대 최대’…고령자들, 아픈 상태로 살아가는 기간 늘어나 - VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCOUZEUlFOVWc2THZQb2l2dzM2Y1YzTXNCYWF3eVo5VWhMNGpNdEVDb1Iwel80TUJBTDNRVEYtRmJuWDdKcGppeDVpS3VwOThEdWdGdnpMYXVwUWhuZ1RUV045eEt5RkXSAWpBVV95cUxQX1ZlSmhQQ1BlSDFMMlZNT2N2cjJtdWtxdGRKaHhxLUp6MXl1d2JEamdFS0otZ2pxM2lZd1dTYkhONkZ1RUlLM3o3THJNWkJDb29OYzREd2xOcnFEMGdJeDYzMDlFTGJHcy1R?oc=5",
-          "published_at": "2026-12-01T18:46:07+00:00"
-        },
-        {
-          "title": "[무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5",
-          "published_at": "2026-12-01T15:53:08+00:00"
-        },
-        {
-          "title": "수출 11월 더 날았다, 1216억달러 사상최대 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tOXJtX3k5MzRnZlVDTGpZalc0VDB3ZDBiN1pWQjlYR1NXaHVJMWNnU2FLVFVnQ05fTWJzcVExSnNWLXBCN3BGQW03bnU5bldHTGpYMXRrSkY1WlkwQVd5bEc2eDU3RkpMdEtxS3VOOFcydmVQcXfSAWZBVV95cUxQVlVpSEhFRlI1MXJnRXlxUUFabEVsVm1LRFNaNVJUUnRnRG5YSXk0ajh1cGhTYUs1bkg4MTFIaDBydUk1SzM3UFhuN2o0NTB3cklELWE3LUFma3JqVC1tMnQ1d09FNlE?oc=5",
-          "published_at": "2026-12-01T15:30:00+00:00"
-        },
-        {
-          "title": "11월 수출 1,216억 달러 '사상 최대'...반도체도 신기록 - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfaE5sUjk3MVNzdnc4OHdINkNQZ2F1b1J6VjVNTnl2ejJmVW9QWEw2cTJlQzNFZFZxUkp2dnBJcHYzakI5RTBsaDFVMXN5ZzhrVVpNSjZFdHhyVm5lWmc?oc=5",
-          "published_at": "2026-12-01T14:25:00+00:00"
-        },
-        {
-          "title": "11월 수출 1216억 달러 ‘역대 최대’…'반도체의 힘' - 뉴스로드",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zNkxfTXkzODNvNjBRTGtDTDBZZ08tNnU4U0xsTzkwcjNOUzJJclgxWVFWajBnM0RVNk83X29KMUZ1VUpHLWN5TDRNTWJnd1pvQ2pVaWx6dlRQQmhucW1CNXgtX1FXNHN5TnNCeNIBb0FVX3lxTFA4ZmlrS3VzeE5qNmpnTjB1ZEZ6aTNqOTRhNXN1NEVfcWlEWDJXRE9BNkhNcEZoYWlLdWZwNFZDOG94ckxtZFhSVWNOOTNxYW5BaTUzYU9pMHVQOVdDX2NKQUV4SXFKRElrSEQ0U0JvRQ?oc=5",
-          "published_at": "2026-12-01T13:21:08+00:00"
+          "title": "11월 소비자물가 대구 2.4%, 경북 3% 상승 - Tbc.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUNxLTFRQXVfQXNWVjVNcnJZaUV1aTJSX3V1MWdzS1JKTHFoX08wNWJmTURqZ0haNlIyczdmTEs1azJ4MGZXR1JQVHNjaGc2eXEwekI0QnA2cWpPMTF6c1MzSXgwQVh4MDN5MjRqN1laN3pvajRSNklUNGpqbk1IeXZKZG5lZw?oc=5",
+          "published_at": "2026-12-02T23:55:54+00:00"
         }
       ]
     },
     {
       "keyword": "기준금리",
-      "score": 99.34,
+      "score": 62.81,
       "articles": [
         {
-          "title": "코스피 겨우 5000선 회복했는데…\"기준금리 3.5~3.75% 유지될 것\" - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3d09CQWhFa05lWk1jb2lnNFRsMHg4T1YtcTA5WHNTRHd6RWlKQk5ORmZubVVnV1lVMUJZQVk2SUVpMW5nbVBEXzFyMlVSQUd2ZlhaLVROOUcxVGItU295WNIBeEFVX3lxTE9WTmZfZi0xdEdtRGdHZ20tVVZwdFRjX1k3ZEtPb25HdmtsWmJWVGVRd2R6elpIYml2MVdmNWUxT1ZRWW5TVmxueUt3R0p3dUlORDlhMU1Vb2ktTHBHUTBkSmlhUWdXYTFIaGxxRGdLTjViaVoxeUcxaA?oc=5",
-          "published_at": "2026-12-01T15:00:00+00:00"
+          "title": "기준금리 오름세에도…생보사 공시이율 ‘제자리’ - 보험매일",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BZmFkRUxmejR0a2d1a21YR0JCWmpuYzZ0d3dtMEI3a2JFWkdmSUY0UFoyLXFsTlZSQlJvZE10OFV0X19HNXBRM2R2Nm4ycjNISEI2OHp0S1k1aHlKUHJyMUZ5OUgxWXNT?oc=5",
+          "published_at": "2026-12-02T22:57:42+00:00"
         },
         {
-          "title": "기준금리 인상에 은행권 예·적금 금리 줄인상 - 민중의소리",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WUlFlQXYyMHAyV3lGcnhwb2F4YmFHVlNYNnpwWF85MXktLUVGTG5HREVyRmdaRFNodXNVZXUwejUtTkVVRXdEQzJ3TQ?oc=5",
-          "published_at": "2026-12-01T12:24:53+00:00"
+          "title": "미국 11월 민간고용 7만6000명 증가…기준금리 결정 영향 줄까 - MTN 머니투데이방송",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4eFRyemdhU3pCV2o3d0l0TFN4R0xveDhjYXZxM0VkQ0RqeG9URUxHUHNadnR5a3Z0cmNlc1JfWVFYV3A3dktoajZhempBb09uRHhBZGRnR08zbmpYdU1r?oc=5",
+          "published_at": "2026-12-02T15:33:06+00:00"
         },
         {
-          "title": "이재명 대통령, 한국은행 기준금리 인상에 “불가피하지만 부정적 파장 최소화 대책 적극 강구해야” - 시사뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXRQamc2ZkZOVks5UENWbjBMelQxb0hhbWZYOHhzNVlPcUt4S0ZCa1Q2M3N0LW1iejUteE51bVdBOERqUS1rXy1wZEd3Zy1NR3Npblg3VHhiN0pUNTZ5enNSMA?oc=5",
-          "published_at": "2026-12-01T11:30:48+00:00"
+          "title": "폴란드, 기준금리 3.75% 동결…긴축 논의 내년으로 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lNy1SMU1QMGs2VEo3Q0dJT2luS0xlODhUQXFRSXdaYUdtYVR0alRNYll0cXVIMjlBaW5JMzhZNlpOZGtnQV9TVmgwaDhQR3hDN09nTzlZSzFmX2xaT1BsSVJESUViOG8?oc=5",
+          "published_at": "2026-12-02T14:56:00+00:00"
         },
         {
-          "title": "\"금리조정 불가피\" 이재명 대통령… 기준금리 3.25% 인상 속 민생 주문 - 자치의정브리핑",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOakF0ZF9kTnZzVVVHQVBDeE5CN0FuTjZEUWFPNXR4Nnh5OXBGcUlrcGRwVDg0YW5DZmNqb3ZWVmRKaUpLLWRHeHp5YXNTYnppRzZoYUZJRV9LbUMwc3FB?oc=5",
-          "published_at": "2026-12-01T11:17:26+00:00"
+          "title": "유가보다 무서운 ‘근원물가’...한은 기준금리 3.75% 가나 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lYVBrTkNnVTd5WlVBTF9ONVBIUFFMNkJDSTZlandPNTB1bUh2NjFILXNPUjJPUS0xTGxrem1fVENsTUY4di1ma1B3UVM5Z2djTWduaWdOa0VhdWs?oc=5",
+          "published_at": "2026-12-02T06:24:56+00:00"
         },
         {
-          "title": "기준금리 올랐지만…유동성에 갈린 은행권 예금 전략 - 대전일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SU1FlSWV2UnpCUGlWV0tYdWFZQXczaUI0eDRHYjI2cV9NdG41empFcXkwM1lNbWk2UllIanZrbVBsWGZjQXhyVEdqdV9HTkx0V0hjOHZwaXBiemJycDZVeEdoSm9VZWhMRWNmMGo0NNIBc0FVX3lxTE9YcEJJTU9fSnZlUndYazZDRC1aY1RndEE4SDJVaG9DYjQ2UFBwVlRtdTlSUy1kRU1yUjFLcTBiVUo2MW5YSmRUWmJPMUIyY2UwS3FRRk5JOXowZ094cG5rY0Z6MlFKWUpqUnNuTlBXMDJkY0U?oc=5",
-          "published_at": "2026-12-01T09:19:36+00:00"
+          "title": "[부동산] 올해 세 번 오른 기준금리… 내 집 대출 이자, 얼마나 늘어나나 - 시사 앤 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JVVNQdGlLZndQd2diWEw1RTgtS0xReVg1SEt3cDQ2RWxwOWpFSl9odWhlUWxQZXpXbTFaZXJKdlhPQ05RSnNtM3dDT3M?oc=5",
+          "published_at": "2026-12-02T06:15:14+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "최대",
+      "score": 56.54,
+      "articles": [
+        {
+          "title": "한·일 실질실효환율 격차 사상 최대 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UMWp2UGFqdUw4akM4dWZ4N0piMmVEMERFZHFiTG1qMHAxT09wSENEeVg4a2xXMFo1bVBFNlJ2NXNTcEpIMld3MHRaUkJIdw?oc=5",
+          "published_at": "2026-12-03T00:04:29+00:00"
+        },
+        {
+          "title": "수출 호조에 불어난 외환보유액 4492억불…4년7개월 만에 최대 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsTkdNODdvSUVSVy1Nd0V5eVdtRWwxTUxvaWNKaHFiRFFyeVRmaXkwMXN0bVV1VEYwUmk5Q0FrYkR2bGk3aVd4YWtvZWNNNkVydWZEQk5ZdFZZdHlvb25XMG56a05xWVVkcm5B0gFwQVVfeXFMUGJ6NkJ2UDdlcGtmMHBVVklweHRzS2RyRjlIZHBkM21ZN3dDNUFOUDU1Mkx5MG5QaHdKSFJFSGJacjhCYVJoRHRxZWh2WGwtRFFnVE1hNG5sYUtqUFhKcFBWMHlqRktlUGlxQUR4STctbg?oc=5",
+          "published_at": "2026-12-02T23:58:25+00:00"
+        },
+        {
+          "title": "식품업체 중국 수출 등록, 최대 3개월서 10일로…비관세장벽 협의체 10년 - 간호사신문",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajZtRDhmRFotSldsc0Z3RFk3N2FNMGNRVWNjZkd4ZGxPTmtZQk80QjJDc2Z0dEZTdHU3dDlDZlhULW1ZU1Z2dGZJakVXeU1zTnVqYnM1Qkc4NzlURUUxZlRoWmdGVnNjNUZxTnRR?oc=5",
+          "published_at": "2026-12-02T23:55:39+00:00"
+        },
+        {
+          "title": "한일 실질환율 격차 역대 최대…원엔 19년 만에 최저 - 서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52QXJGODByVGhIWHlWRmJHSG9fZUdvaEZiWDN1QURIZkxLaU5XQjl3YjlEUHR4bDVFWjhpTFB1RnRvREZkMEVWbHJ5bTZuSzNCU0kzVXo5Q3pWeXdYRUlTZXduVEs?oc=5",
+          "published_at": "2026-12-02T23:54:58+00:00"
+        },
+        {
+          "title": "중남미 최대 경제 브라질, 5년 만에 분기 역성장 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4ZndsVHhKTFZQMXdhNDRaYndRZk8zazRHVVFWS1h4QmNIUXNYRlhWQUlOYnpGNjY2Zk0wanp5YWlsWC1WeXJXVEJzVkV6blMzQy1lcXR2NEpsUk3SAWBBVV95cUxQTGVId2pGenFkNjFwZHlsbTcwNWdMMmpUSUNFeVpJQ3IyY3ZJNXpiX19DbmJfTVl2UXkxeFRUOWpBTWpXdERDZFNXY1VvR3pIaVlzcXEzLXBxRmJyelpQbWI?oc=5",
+          "published_at": "2026-12-02T23:18:11+00:00"
         }
       ]
     },
     {
       "keyword": "인상",
-      "score": 91.24,
+      "score": 56.27,
       "articles": [
         {
-          "title": "유로존 물가 3.7%로 둔화…ECB, 12월 추가 금리 인상 가능성 - 지이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ySmJmT0NPSDUzZDRIbDRQdzhQcDRvb09JMzczZWstNTdQQjBNblFWTXlUbERQZmh3NFYtdkY1aFBmWmt4OFJPeHhXYXlWZURwNEZqeEpGeEFTWHJrN3dJa244SjY?oc=5",
-          "published_at": "2026-12-01T19:40:36+00:00"
+          "title": "우리·국민은행 단기예금 금리 인상…연말 자금 이탈 막는다 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrUTRLa3JzVlh0ZWVodnZtLVYzLVVMeUpSNGtsZkRHTjV6eHJMbHl6akZqeW1PYUhWSmFNYjhpcG1mR3dveDNVQkN0V0JsS2kxR2VyWTBTbWFGZjEyS1lLWTNjUUVVaTA?oc=5",
+          "published_at": "2026-12-03T01:00:00+00:00"
         },
         {
-          "title": "\"금리인상 신중해야…물가상승 원인부터 점검하자\"[만났습니다] - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWi0xX3JsTWhmdGZ3Nlh5M0JKY05ManNyREFXLXlYQWJ4QWhMZnpPZnEyZThMMThhVzRiVVRsNFU2VVM4TDZIVGJ6YjAzbWo3b3p4eUg4a0czZHVBQjlBcXhEejBMOFRJNG5FMVhLS3ZYV3p0TmFkdk9GaFhqZUo2Rw?oc=5",
-          "published_at": "2026-12-01T19:10:03+00:00"
+          "title": "연준 \"다음 주 올리고 또 올린다\"…이코노미스트 93명 전원 '인상' - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BekFlMmkyQVNWOVVvYXVQWldpUWR2NjZiUnM1b3VyREM3ajA5ckVnOExMM1g5RmpCVlNJak1PYkwxOTJMRGxncnJtOXVsVU51THZQX0l3UlpyQTRIWjVfQ1JVS3ZRWjhQRjhMZ0ttSDY4VjQ?oc=5",
+          "published_at": "2026-12-03T00:30:31+00:00"
         },
         {
-          "title": "미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SnVXN3BYSDBod2tjQ2xEeFdUSUpYVUtPS1UxV0ZaVmhnMVVKMUpZTmlZTDBRb3FUY0NFbmF1blhhdUtacW5JZk1sUzZsaGl0eElXTEtmdEsxX3BS?oc=5",
-          "published_at": "2026-12-01T17:36:00+00:00"
+          "title": "연준이 더 무겁게 보는 변수가 있다 금리 인상 너무 겁먹을 필요 없습니다 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DX2ViOVM4SW9DS2JXSmRZSFI0c2VEeER5T0lFZHRsdzJjNkM3YVh3YWtKX2RJeC05d2U3UzR5d3VneTZjV1FIbnRnd2F2YjVfMWtTcFFJZlhhUjNGa1FoeTdWZk4zTGQ3QWhHYVFPREzSAXRBVV95cUxOU3lIMTNJNHZ5bnRoTzlpRkE5NGRyMkVBWjI4SUJvTXQwaFN6a3J2cVAtTzJyVnNUdTJOWFlFdDdhNUdYcnVYZklFNk5nRkxULUcwcVJBSjMzd25OODNpZWVmdUhZb0pyWXU2NUtXbm9SVGhscQ?oc=5",
+          "published_at": "2026-12-02T23:50:35+00:00"
         },
         {
-          "title": "BOE 부총재 \"추가 금리 인상 확실한 건 아냐\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wdExURktyZ1I5UmVoUEVOdlVhenI2TUg1eEgwTEx3bEJOVms5YW50VFNtanlPY25zSFZaRXFwajFrYWM5NnQwLWVfZ2JzZUpnMzNBSi00M2xQUGx4aXBNV2tqU2wxMWl2d2NkWS1VRTI?oc=5",
-          "published_at": "2026-12-01T15:33:15+00:00"
+          "title": "美 경제학자 93명 “12월 금리 인상”…내년 추가 긴축론 확산 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmdGa2pvX2V1MnExLVlsX3NUQ1lTb2xXY1JvSl80RTFFMkN1cnY4bWxDeEI0RG1qTUVrWmJScExvUUllTWctbVp5TWdwMlF0Rjk2aU1raUhUM0Y1dEJJcHFteXR0eWdXaE1SSVJQa2NudUtUdHBqWGFRUnBwcVVfMWR4M1pwOG4w?oc=5",
+          "published_at": "2026-12-02T23:27:29+00:00"
         },
         {
-          "title": "유로존, 11월 인플레이션 완화…그래도 금리인상 가능성 \"96%\" - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONnR3Vy1rT09COW9WdldmeHZUeEhEd1IwaXlaTEplUGNlUE1rUWgyQUpfclRkUnl3T1hiMFY4OWtZLTYxUlQ0QnQzd1Y3QURzOEp3aTB0bUptZw?oc=5",
-          "published_at": "2026-12-01T13:10:15+00:00"
+          "title": "일본엔 한때 달러당 161엔...당국 세 번째 개입·BOJ 금리 인상에 무게 - www.thecommoditiesnews.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84LUJSVThLdXNHdklhX1E0b0FZVHdtTkVJanJ3NlBpV3MzcnJndXJISlV3RGplbVNJUjhSc0xISHdsZzBiVWRiYmU1Qm9MSGZadXBNNGVacU5nR1VfSk9JaGFZR2ZPRlBjQzM1LWhjdTljWTFvUGpV?oc=5",
+          "published_at": "2026-12-02T23:06:51+00:00"
         }
       ]
     },
     {
       "keyword": "달러",
-      "score": 74.91,
+      "score": 50.67,
       "articles": [
         {
-          "title": "미·일 금리 결정 초읽기…달러·엔 160엔 돌파 시험대 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnp1N25TMzc2OU5OekVRUUw4ZFpaRGhOenA0TFpKZnRJZGxPNFRPSlBwdTkxeVBuWDBZTGtmT2VDYmxNMXpFdEVldnFJN000QkY5NW5ucG11QVhnSXBqa3JhUHNEamJPUDg0bEsxNzJCN1kxN0ZJT3kwek5qVEVXYWJRQWFObzdI?oc=5",
-          "published_at": "2026-12-01T20:00:00+00:00"
+          "title": "환율, 1320원대 초반으로 하락…美 빅스텝 가능성에 강달러 추세는 지속 - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jclpUbXg5UWYwTkotSnFSSHJOTHhkR2l6M0JDMHZuSkN3MVhyeTAwV0xINGpvUlN5RmVBc0J0eXNOUzZYb2F0Z01SYzdnUWFacjRfblE0MjFMNzNqbVE?oc=5",
+          "published_at": "2026-12-03T00:46:00+00:00"
         },
         {
-          "title": "한국 수출 1조달러 시대 열었다…반도체 의존도 51.8% '양날의 검' - 지이코노미",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11UXRUSXNWaVU2ZzVHbDhKeGk2LU9iVkhVNGw5SnUxNEhwSFFuNWRINUt1amstb0hfazZaWHozZzQzSHh6Wk45NFc3NUFhN0RiUEg3RDFMRFNkM0g5NGZuem0tUEE?oc=5",
-          "published_at": "2026-12-01T19:54:48+00:00"
+          "title": "원·달러 환율, 0.3원 오른 1326.5원 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjFvOXZfOGNyMWtndDl5TExqN3FLYnljOXFabjA1bk1zMnJzVVlCZzhjcXU3YlhhdmEyV29NUS16RVZHWTlNVTJvVTBRSVA5LVlNcnBxQ0o5dXdhMHZ1a3NOdWZBR25UUDJDYnpTTTg0cWltLUFqYlB1aVNwbDlWc21VVk03QdIBmgFBVV95cUxPYTZRbExTQXQtVXZ0SFpsZlhMeWZJdHRFQ085eThVYWNod3pPQzh3RG8teXh4ZF92ZjV1Sk0tVzJWYldKQ2QwX2dsaUNBZWt2SzNSdkxTdEFOU1RxTUx4dFR3T3NOYWw2NndPaVFlQ1VPQkJCaC1MWTNSYVpHNUdfTW5Na0xsQjFWdGhhV1hIZ3NLd3RoVTZuaUp3?oc=5",
+          "published_at": "2026-12-03T00:31:04+00:00"
         },
         {
-          "title": "[한국은 지금] 한국 11월 수출 1천216억 달러 ‘역대 최대’…고령자들, 아픈 상태로 살아가는 기간 늘어나 - VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCOUZEUlFOVWc2THZQb2l2dzM2Y1YzTXNCYWF3eVo5VWhMNGpNdEVDb1Iwel80TUJBTDNRVEYtRmJuWDdKcGppeDVpS3VwOThEdWdGdnpMYXVwUWhuZ1RUV045eEt5RkXSAWpBVV95cUxQX1ZlSmhQQ1BlSDFMMlZNT2N2cjJtdWtxdGRKaHhxLUp6MXl1d2JEamdFS0otZ2pxM2lZd1dTYkhONkZ1RUlLM3o3THJNWkJDb29OYzREd2xOcnFEMGdJeDYzMDlFTGJHcy1R?oc=5",
-          "published_at": "2026-12-01T18:46:07+00:00"
+          "title": "1320원대 기록하는 달러/원 환율 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6WTg2ZUlmWF9UQ3FaSUJacmg3QjhBQjhjS2lOejd4a01qUXpfZUNKMWtQZnFIZkJSSEc3MlNycW51cVA2MFhFeTVOeTNhVjI3YlhkM29zblg0a2ZR?oc=5",
+          "published_at": "2026-12-03T00:27:00+00:00"
         },
         {
-          "title": "[무역] 한국 11월 수출 1,216억 달러 사상 최대…반도체 호황에 무역흑자 486억 달러 - 굿모닝베트남미디어",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzQ09VMDJxamw0RkVLbWQ5SWVtZUJtWlRfU1M3WngxMTdld3VIc2VXMGpWT3lHSmhUbGN4SUF0MGRUTGQ0Nm12V25SalNCRk5hazU0bi1DZEhpOFNMLU93X01BLTZSU29qR1F3UDRKRQ?oc=5",
-          "published_at": "2026-12-01T15:53:08+00:00"
+          "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어 - 조세일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IUGFEYkZTWDZFaDJRcWh3aTE1T0tGand3S1ltYTFydDFudjdLSUx5VWNUV09MRUdJc2lnU3B6QXc2MjhrdWItazZCYzNUdUhqVVBZLXJuaU9wVTVFRVFxVmtqa3F2U2F6aGJTRTNEdWVwZExH?oc=5",
+          "published_at": "2026-12-03T00:10:00+00:00"
         },
         {
-          "title": "11월 수출 1216억 달러⋯ 또 月 최고치 - 국민일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Vi03QVhzbk8xSGltTmtJdDRLNVZsVWFNWlYybXcyWU1RTUVzR2FUcG1vajRRYXdoQUtPTmYycjJiMktYY01VbWVwRTVoNE5KXzByWGZtY1U?oc=5",
-          "published_at": "2026-12-01T15:42:00+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "연합뉴스",
-      "score": 59.17,
-      "articles": [
-        {
-          "title": "이란 협상단장 \"우리가 석유 수출 못 하면 아무도 못 해\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yOVJaY3ZSUEFJd2NnU3p4RkV5bHBjX2NnaFB5cnU4OHUwM2tRRWNYT0V1ZXpSYVBkWTVHck5qeHI4TnMyQ29YLWNteVVWME93MmJCNUM4VnBrWW1yZVhTQdIBYEFVX3lxTE4yOVJaY3ZSUEFJd2NnU3p4RkV5bHBjX2NnaFB5cnU4OHUwM2tRRWNYT0V1ZXpSYVBkWTVHck5qeHI4TnMyQ29YLWNteVVWME93MmJCNUM4VnBrWW1yZVhTQQ?oc=5",
-          "published_at": "2026-12-01T17:05:53+00:00"
-        },
-        {
-          "title": "11월 수출 또 신기록…반도체 비중 절반 넘어 - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlZ25GbmV4dWJCSmhLeTYwbk85R181WEtOZ3BQMmtTQjdrN1JaQXUwM3JvZVBMUFdoTmV0UGR1TUdzWS13b3dqRF9hNHZSUU54S2NGMEtWVWRzM2NnNEN2SlRpOVNFZVE?oc=5",
-          "published_at": "2026-12-01T14:09:00+00:00"
-        },
-        {
-          "title": "김정은 국빈방중에 中 외교·안보·경제 분야 고위급 총집결(종합) - 연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MWVhCX0dqUHZGUVZJRG1MdkxmTW9iUVRqazZILXFPamFiSTNjNHF5b25qZkQzWHFJTUlmZzNzUW0wQ3JiWlp6Q0Mtd1JUM1NfbEJ1WFByTllqdFpGaExUTTY4dHZ2MU1HbVJFemtod2dpMDhx?oc=5",
-          "published_at": "2026-12-01T12:30:32+00:00"
-        },
-        {
-          "title": "李대통령, 대구서 전통시장 두 곳 방문…장바구니 물가 점검 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZeXZWN3k0LTRsNWZIUXRENWk2dkNaV1A1Wm9Vc2dLZF84eTZhTE1yMkRtUUotbGtGY1M0MmdMM3NYY2FsTjNiSFhGb0NNcmFuVTAyZlRBdENBMVHSAWBBVV95cUxOQmxocGR0eHpOM3Q5aHJQdV9uRDlyNEZweHpHSUVBTXBqZmFNT3pjck9DTzNKNnlVZWdwSFBkdTVWS2pyakxxMXBpT1h2X2p6c01RUzJwSU1EMU83amVES2E?oc=5",
-          "published_at": "2026-12-01T12:14:27+00:00"
-        },
-        {
-          "title": "유로존 11월 소비자물가 3.7%↑…5개월 만에 둔화 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jbTB5U0k4T24tMFZWR19WS2xXLThtVi14bG1vY3QwUXFiLUd3SDh0MUgyN3hhZVRIZmV5MnNmZTVhNzkwQ0d1eXo0WW15dE0wOGxhclJZU0t3V2fSAWBBVV95cUxPdENEdDczYmhGUVJ5YUxpZ0xhMU90VDBGT2c2NFJDVnk0UHF4QVpWWXRrMFRoaTdFLUlFVXllYzhfdkxfX3Q1a053Z0dMT1hnX3NZZzhMQmNOVXNQU1Fxdzg?oc=5",
-          "published_at": "2026-12-01T11:02:24+00:00"
+          "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RazhsY1BYZ2hFRFJRV1RLUnR3V0gtZmlrd01pdE5NQkQ3MUlpdjJqLV9WTVdMN3EzbFNIaS1fdkJzQ241Zy1GQl9jT0t3RGkyakhjdWV6MkxPQQ?oc=5",
+          "published_at": "2026-12-02T23:45:22+00:00"
         }
       ]
     }
