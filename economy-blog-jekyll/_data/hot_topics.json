@@ -1,303 +1,303 @@
 {
-  "generated_at": "2026-12-14T18:25:24.414560+00:00",
+  "generated_at": "2026-12-15T22:34:09.900785+00:00",
   "source_count": 4,
-  "article_count": 381,
+  "article_count": 391,
   "top_keywords": [
     {
-      "keyword": "수출",
-      "score": 200.09
+      "keyword": "금리",
+      "score": 131.74
     },
     {
-      "keyword": "금리",
-      "score": 145.66
+      "keyword": "수출",
+      "score": 128.02
+    },
+    {
+      "keyword": "물가",
+      "score": 123.46
     },
     {
       "keyword": "인상",
-      "score": 95.28
-    },
-    {
-      "keyword": "달러",
-      "score": 83.15
-    },
-    {
-      "keyword": "기준금리",
-      "score": 63.21
-    },
-    {
-      "keyword": "반도체",
-      "score": 60.6
-    },
-    {
-      "keyword": "11월",
-      "score": 59.08
-    },
-    {
-      "keyword": "연합뉴스",
-      "score": 58.07
-    },
-    {
-      "keyword": "환율",
-      "score": 56.88
-    },
-    {
-      "keyword": "연합인포맥스",
-      "score": 54.96
+      "score": 102.58
     },
     {
       "keyword": "내년",
-      "score": 53.98
+      "score": 95.21
     },
     {
-      "keyword": "ICT",
-      "score": 52.79
+      "keyword": "추가",
+      "score": 76.77
+    },
+    {
+      "keyword": "연합뉴스",
+      "score": 72.66
+    },
+    {
+      "keyword": "하락",
+      "score": 71.24
+    },
+    {
+      "keyword": "11월",
+      "score": 69.72
+    },
+    {
+      "keyword": "기준금리",
+      "score": 60.67
+    },
+    {
+      "keyword": "총재",
+      "score": 55.76
+    },
+    {
+      "keyword": "한은",
+      "score": 53.62
     }
   ],
   "hot_topics": [
     {
-      "keyword": "수출",
-      "score": 200.09,
+      "keyword": "금리",
+      "score": 131.74,
       "articles": [
         {
-          "title": "임금님표이천쌀, 17년 만에 싱가포르 수출 재개…동남아 시장 공략 - 경충일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQWWlzNXZfTXBoSk9Tb3JEdVUwSl8wMDBhZEYzV2dpMEZqSXkxMlIyZmZObHdoenQ1cGduRVZCU0pYOE95TXlvOHZ5TlZKRXQ4MjZoYUJJOTc?oc=5",
-          "published_at": "2026-12-14T17:43:37+00:00"
+          "title": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83% - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1N3d3hiUUJOQkVDOTVWazNuUElHWnFhclVNS1ZSN2JSWElaa1loSWxfeXI4MC1uV0p6TnpKckkweEhjRG9ycDJNb1FhSlFGNWF2LXVubjVBbVd0RXJ0SmViaXBNY2NDUlY4aVNYVjZ5OHczR08xcmlBTGZDdmVIdmNn?oc=5",
+          "published_at": "2026-12-15T22:20:42+00:00"
         },
         {
-          "title": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQlk4cjY2Zk42QlhMQ2Z3MU1oV2lRTWF1VVdfb1VnQUNZTWo0Q1MtQWVwRFl3WktZcWhzbHk3N0FLY0tLV3RoLTRFRFdMemtPLVdLYzN1ajA0MkHSAWBBVV95cUxQcTRrZ05Vc3ZyRUZoUGtieEtYemQtWG1OTmg2VjNybDh5dVEzWXRGQllRNkR5bWo2YW9oZ3VxNWE1U1Q1MVd2RVBJZ0RCVkxGdlpsX3RhUXYtYlNnXy00Mmc?oc=5",
-          "published_at": "2026-12-14T15:51:30+00:00"
+          "title": "한은 ‘물가 복합충격’ 경계… 기준금리 3.75%까지 열어둔다 - 이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VERRTmtXaVg1SU0tTFdHYmR2Uk56Q0RUN0w2T1FJWDNCZ0ZKSWdtVjdUT3BoME84TGhRYVZIUUVNQzJVYlIyZE8tVVhlUGs?oc=5",
+          "published_at": "2026-12-15T22:06:00+00:00"
         },
         {
-          "title": "반도체 수출 1년새 3.6배로… 사상 처음 전체의 절반 넘어 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xc3ZYOWltVFpVekNhMC1NUnpFSEhhTi1MZDh1cGdpWGdiSWNSWEN0dEoySm9PMUdENVRVTjNGXy1zbThDY29BYUpRdG51U1o2c1U3YThSampoeWtzUVhKb2tpVjZqREpqUnRwRXUzOXV3Q3djbEHSAWZBVV95cUxNaVdSTHpkUHNGZUp2cENtYW9MaFEtMHFpQnYyaU8zbEFqdDhUbnN6eGlHX2hVcVhFRkhXNmp6eVFHZWhubmxhOUxLV0FiX2NIbmExSmZHUXFRTTAzd0w2eWdaOGtiYmc?oc=5",
-          "published_at": "2026-12-14T15:30:00+00:00"
+          "title": "[DQN] 이환주號 국민은행, 차주별 금리 '온도차'…701~750점 부담 '확대' [금리로 본 포용금융] - 한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CNDNQQ2x4dklQSmtUOG15UjNFVkRQT3N5bThkSFJDSzVjNnk0Smh2YVBiNWJSM0JWZ1pXb1YzU1NrZnRXTU43dElzaVVqTlZ6NVRtdXJRVkkxRVF4RVV4QThNSjd3V0hSVnBzRUhBdWZGTS1QYndBZWVsQXQ?oc=5",
+          "published_at": "2026-12-15T22:00:00+00:00"
         },
         {
-          "title": "미국·중국 넘어 중동으로⋯ K톡신 수출 94% 급증 - 국민일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTm55bnNWYUhsMy1kaExwZmtJdlgtcVNxemRWMlU4Z2IzZmljTFhKSUJQLVAtRkFzdkZ6ek91cmZhSGN4MDIxWGFCQ08xZVNWY2hUblhrc2U?oc=5",
-          "published_at": "2026-12-14T15:24:00+00:00"
+          "title": "다우 5일째 하락…'금리 공포'에 올해 상승분 다 토해냈다[월스트리트in] - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0xkcUpSNkFMbDVoOFhiMXdjbThrM0pXZ211cGZTb3lFU1A2VEtaXy16RVBQVmF4LU9PWjJMUDBHeXE0UXMtU2xJbGQ1XzdJblItS2xWdXBtQ2d6T0dGcnhTR1k4NHZSYm5ibGRmTmRXUl94enBoVUN0X09FZU1Sdw?oc=5",
+          "published_at": "2026-12-15T21:51:01+00:00"
         },
         {
-          "title": "미중 회담 앞두고 美 반도체·양자 수출통제…中 \"필요한 조치\" - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdWxHVEZsWVdlX2dGNmtsWklPaG1MdldEd2JtQ05qeEVtbTZuVV80RUZRd1pRalZCSTBxWjFzNFlZcnlHdWxsQVN4QWp5eWF0VW9kWU1VZDlIUWJhS0E?oc=5",
-          "published_at": "2026-12-14T15:03:46+00:00"
+          "title": "장단기 금리 역전 코앞…\"경기침체 우려 vs 시기상조\" - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SOFNpdm1lNGlJallONFBqclp6RlRkdHdpVmp0a0NELTRGLThBTDlTeVRFMjZEY3NkZGtTdk5zall3VldZYllkTkJSNjFaRjV2bEhvTExoaU9XX0gxVk1IWQ?oc=5",
+          "published_at": "2026-12-15T21:50:00+00:00"
         }
       ]
     },
     {
-      "keyword": "금리",
-      "score": 145.66,
+      "keyword": "수출",
+      "score": 128.02,
       "articles": [
         {
-          "title": "美 주식·유가 상승세 주춤하자 국채 강세…10년물 금리 4.7%로 하락 베팅도｜Global Money Club - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40SnEyWGo4WDBwMTI4NF9WWGFhcEJOV2N1VFB4bnMyLW53aFFIRElUS1Mtam1tVVN3YzJURmxyZEk1ZmpUVDlBWTlZZUZkbmljM2k4VEVIV2phU2s?oc=5",
-          "published_at": "2026-12-14T18:10:03+00:00"
+          "title": "인천항 ‘중고차 수출 메카’ 위상 흔들리나 - 기호일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jNURQdEctVTRaWWpmOUtvTkNfc2s1YS1ZdXVXczJwUWFRUktYYnRUNnplZnN1RjYzVUZpamtqMzZJWHpXbXFrQVQ4dDdnMFZMakdvVVV6dzAtQ3BDdk91V1FIdGtFcGVkRS1NZG5PVQ?oc=5",
+          "published_at": "2026-12-15T22:15:44+00:00"
         },
         {
-          "title": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
-          "published_at": "2026-12-14T16:50:50+00:00"
+          "title": "송미령 장관 \"2030년 대미 K-푸드 수출 30억 달러…미국인 삶 속으로\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HWTM5SWxCeWFnUV9pWHJ5U0VHSWlxbkRaUGMtaEFBbkZnRVZRYkZ3clgwRG5CRDNDVFJuOWJOWDNQUDI1VFhOM1pQMVEwaXYzMUhWR0daaURjX1c0?oc=5",
+          "published_at": "2026-12-15T22:04:00+00:00"
         },
         {
-          "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) - KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40NlJ4MnBkOFBFcjFHYTlYeHFRY2JkeHRCc0JNdXJ3UjdyVmhJcGNhb3cyZGcyNmhVZF9SNExXVVAzTHd3Nm4xTXMyd09TMVlqRnFwQ3NkSHdTT3IyckI2dXBsQ1VnR1BEdmNMRktDZ2FBQQ?oc=5",
-          "published_at": "2026-12-14T16:29:39+00:00"
+          "title": "송미령 \"K-푸드 대미 수출 2030년 30억달러…한식당·물류망 승부\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBES3l6MkZNb3A2Q2czLVVkVG1aZng1RHhNc191RXkxT0lCZmpzVk1pNGw4eWdGTFg0NTkzRnc2Y0U3LXE1aTZxY3QzdEdBWDlUZV91STlpel9UU08yVXJBZEpNUWViZXNiTVY40gFwQVVfeXFMT21CcmluWVAtZE5wOGRUOGFvV2xEcWNNcnRIbXF6UUVRckxLaVVLaTVoSkRKSWNDNUZKdTZfbVhVUmtSdVNnOTkzWmV0S3Q5MERKWEswMFhiVUNsdVp4cDExbTVQWG1MMElGWXpTTlA0ag?oc=5",
+          "published_at": "2026-12-15T21:51:42+00:00"
         },
         {
-          "title": "국제 금값 1.2% 하락…유가 반등에 추가 금리 인상 우려 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQl8tMlNoTFRkZVM3QzVrRVNYbWtmSjBRRGJWQjVzeTd4OTh6bkFRT1p2SXVHWlpxTjAxTHZYZktOdnl2WWNyZUpmeW1MYVFMUTkxckpqTkpHTm1OY1V4eS1QaE5OUWRWWFdtWmx4WWJMeEpxdUdnNXl2a3FPYTZrVQ?oc=5",
-          "published_at": "2026-12-14T16:00:00+00:00"
+          "title": "청주대 창보 '2026 CJU GlobaLink Hub 수출타겟 맞춤형 시장 진입 통합 지원 프로그램' 수혜기업 모집 - 충청비즈",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBUEZTX2s3RU1nN1lYU3JBdzhGdDFPd3l0a1ZucEgxaFdJZFpfZ21mdkJ1NEkwQ29jUkNUeEM3UGlhbE55VkN1a0VkMk5fZUFoVThwandnWWRSdWlNN014UW1R?oc=5",
+          "published_at": "2026-12-15T21:50:11+00:00"
         },
         {
-          "title": "\"금리, 중앙銀 말로 먼저 움직여… 결정일보다 연설일 챙겨라\" - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVjFXZEdZMV9FR3FDdzZyQVN2bFF6Q0pCc1NXOS1nbUpPTERuaGduZE1YMUxISkpSamJRTng0akdkSDJIYzloelk4M0dCZkJGUC1LNURtblpZVHpGYmR5RlVBbWV3WGYxeWNXMUt0U0ZVTk16UkNPZEI2cUtKRjVLdg?oc=5",
-          "published_at": "2026-12-14T15:37:00+00:00"
+          "title": "산업용 특수윤활제 대표기업 ㈜루브캠코리아…500만불 수출탑 수상 - 매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mVHoxWS1uMXU1eFUwQmM1VTU1elYxeWJOelR6RnR3d2VkQV81RzlrcWNLQjdvMVYtUndaRFg5X09OeFRIQTlnNmItRnYyRTUzSjI1TG1wWlpleUZmdldRTmNB?oc=5",
+          "published_at": "2026-12-15T21:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "물가",
+      "score": 123.46,
+      "articles": [
+        {
+          "title": "물가 쇼크에 증시 휘청…엔비디아 올 최저 추락[뉴욕마감] - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkczJIbjF0bXJkMXRhM2tzNk5SelBSeXhnUWMyT2lMOHVMR01EbXpYaXhUYVMxOVZDWWJsRmhMX3FZcjBnQXptSFJCRHR6a0hwcjF6YUZiMkZWcWllbk1Wb3dNU0luSl9J0gFuQVVfeXFMTjR4cWZxYU9sRTF2blZiY0dDTllvbVo0V1BzMjM5NTNoXzBQcGNKYTFiMVFnOEhIbzFVaFJoRnhmbHZLZy1qS1JtZ1FaYjU1QVdBMWI0cEFfUjhMUU1wbTZkZ1dPelpLVG45YzhNU2c?oc=5",
+          "published_at": "2026-12-15T22:23:33+00:00"
+        },
+        {
+          "title": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83% - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1N3d3hiUUJOQkVDOTVWazNuUElHWnFhclVNS1ZSN2JSWElaa1loSWxfeXI4MC1uV0p6TnpKckkweEhjRG9ycDJNb1FhSlFGNWF2LXVubjVBbVd0RXJ0SmViaXBNY2NDUlY4aVNYVjZ5OHczR08xcmlBTGZDdmVIdmNn?oc=5",
+          "published_at": "2026-12-15T22:20:42+00:00"
+        },
+        {
+          "title": "한은 ‘물가 복합충격’ 경계… 기준금리 3.75%까지 열어둔다 - 이뉴스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VERRTmtXaVg1SU0tTFdHYmR2Uk56Q0RUN0w2T1FJWDNCZ0ZKSWdtVjdUT3BoME84TGhRYVZIUUVNQzJVYlIyZE8tVVhlUGs?oc=5",
+          "published_at": "2026-12-15T22:06:00+00:00"
+        },
+        {
+          "title": "유가 내려도 고물가 오래간다…신현송 \"내년 수요 압력 더 커질 것\" - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0alN6b0x0YkdPOGlEQTFqbmE4eklqX2E4TXMtTFNPQmhOZ1NubjZNYU5yUEpnTHNueDRUU3dkOVdiaHk1MVF0dUFXdXN3Xy1XT0RELTc1dzlYRk95VnhqbEJ0LUlGOEg4VV9ZdGwtRFROWVE?oc=5",
+          "published_at": "2026-12-15T21:26:51+00:00"
+        },
+        {
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhTlF1RHVqZ3hla0FJazUzRDItSWVmRlpXbmVnTE5fcDlQYmppUXZnMGZwb3VzTjhBOWhBS0k4NlhBNS14b1ZYakRfMzJNYVpHQjBta19xeEdab1nSAWBBVV95cUxOTUdzRU1pWkwyZXMyWmxSZXlyOGVzUENmeVNFWGpIQWg1RG52Q08xQnBVelRnZnFGaTNPLWYyUTZySENVRFBNZFNaOC1kbFM4UmVJMGUyMEEwRHhaR3p1OUw?oc=5",
+          "published_at": "2026-12-15T21:23:50+00:00"
         }
       ]
     },
     {
       "keyword": "인상",
-      "score": 95.28,
+      "score": 102.58,
       "articles": [
         {
-          "title": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdUtlWTZ6ZFV4SnZNUk11N1Z5U1ZzWkxRaTd0cDJQUmJuWTFsLXIwb0NWNkQ2RHdfRTllSmVyTVpuSHJCWVVrWlJSVngxZndjRm5Rdk42MUF6VmJaRm5DekVwcjZlWGItRnRfSUZsZmw?oc=5",
-          "published_at": "2026-12-14T16:50:50+00:00"
+          "title": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83% - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1N3d3hiUUJOQkVDOTVWazNuUElHWnFhclVNS1ZSN2JSWElaa1loSWxfeXI4MC1uV0p6TnpKckkweEhjRG9ycDJNb1FhSlFGNWF2LXVubjVBbVd0RXJ0SmViaXBNY2NDUlY4aVNYVjZ5OHczR08xcmlBTGZDdmVIdmNn?oc=5",
+          "published_at": "2026-12-15T22:20:42+00:00"
         },
         {
-          "title": "국제 금값 1.2% 하락…유가 반등에 추가 금리 인상 우려 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQl8tMlNoTFRkZVM3QzVrRVNYbWtmSjBRRGJWQjVzeTd4OTh6bkFRT1p2SXVHWlpxTjAxTHZYZktOdnl2WWNyZUpmeW1MYVFMUTkxckpqTkpHTm1OY1V4eS1QaE5OUWRWWFdtWmx4WWJMeEpxdUdnNXl2a3FPYTZrVQ?oc=5",
-          "published_at": "2026-12-14T16:00:00+00:00"
+          "title": "뉴욕증시, 추가 금리 인상 우려에 다우 786포인트 급락 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtVHlkOXhVWFVMRW1MUFdoSmx2dHVkQ0N2R3lPMlhWT3BNclBBbk8yWlNtNUlmcVlteGwzS1pLX3NwQ1JyRFU4c0pQQ1dMWjBhLTg3RlVkdllJdw?oc=5",
+          "published_at": "2026-12-15T21:45:00+00:00"
         },
         {
-          "title": "美 무살렘 \"추가 금리 인상 수차례 필요…AI도 물가 자극\" - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZSWdkVzFhRzd4OFVCcXV4T3ZPdWJaeUhSMXJwVXdwSlhjTy14X2hZdHpVT21md2lUMFV6RzFYQ2h5MkQ5NTBsWUZFYzM2NUYwc2VaVnNWR21yUQ?oc=5",
-          "published_at": "2026-12-14T14:27:22+00:00"
+          "title": "AI 수익성 우려·금리 인상 부담에 주가 약세 - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iNFhLZWM3a2Z0VVAzRTRoSFFHVC1oaTFtdi1CVW51SmI5dS1aamYxOTNmVUJYMzVBSm03R2w3Q1QwNmszY3NnSG9rY2lFRjBnRllHcE9xMUtVTDNiWDk1MW9mbnoxNG84dThmZ1NseERQVFU?oc=5",
+          "published_at": "2026-12-15T21:37:37+00:00"
         },
         {
-          "title": "美 이어 유럽·日도 금리 인상 유력… 고금리 장기화 신호탄 - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51TXlFYTAxZjZCQWZKaXdlSzNnNUk1Y1VjWFV3WGY3S3ltZjQyeTRaNXFFR2sxRkQ2MHdzeFVlal9BME1hLVh1a3I3alJBTkZ0QUpUdUF2b1YzUQ?oc=5",
-          "published_at": "2026-12-14T09:11:51+00:00"
+          "title": "칠레 중앙은행, 2022년 이후 첫 금리 인상…시장 예상 뒤집어 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FaFpPODhkRmpFZW9kaGEweE9sYWJaLS1fdDJXRUxlYjh0amdOd0R3ek4zQ0JHNlNGenkyZTVvSGVSdDFaMVhTMll5dHVVVFpDYi1NUDZETGIzZXRzYTM2Q1U0MXRibEJaSV9lTzFDVTc?oc=5",
+          "published_at": "2026-12-15T21:31:00+00:00"
         },
         {
-          "title": "다시 죄는 글로벌 돈줄… 주요국 금리 인상 도미노 - 부산일보",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVHVhbzJncXhVNHNvMHpZNkZ5N1NRTXRXOWlkQzZ5ckdRSld2SW1oMDQyUWxSY1Nwa1ZVTGtRMjM3S2tBZEs4eUZ2Y3NPRmppM1dDSkVNNDc3V3hFNG1VNlNiV2x6MEhZMV9BM0J4Q0kzYjBj?oc=5",
-          "published_at": "2026-12-14T08:49:47+00:00"
+          "title": "금리 인상 막아선 황건일·이수형…“4% 성장 아직 못 믿어” [Pick코노미] - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDZXQ1TkVvUHFSVlFacmFVMjZOajczZlp5LUtrcGRwZmR2Uy1RTk1BTmU0RFBXY1ctbkYtOGxiajM3RHBuQlZVekg3MTB1NzJvU2fSAVNBVV95cUxPdVlTUmVBRmpRX3hwc3NlMWZjUmc3eXhUdkZQb3ZENGlFNVduU1BrTnRPa01mQklBSlQzWmZCaUZsMkkxOTVTeWFuZmtCUE5BSWJiRQ?oc=5",
+          "published_at": "2026-12-15T21:30:00+00:00"
         }
       ]
     },
     {
-      "keyword": "달러",
-      "score": 83.15,
+      "keyword": "내년",
+      "score": 95.21,
       "articles": [
         {
-          "title": "캐나다 11월 CPI 2.4% 상승·전망 하회…加달러 추가 약세 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMUlBeURxZEl0ZGFKekZrS1FNMHluRy0wcThsUTE4RGZKZEFlUWhHU1ZueWU2TDhoYmF4UWQtdHBkVEdLaFFLUWx3OWxXSkdkcFJfSVRodElRZ1Z0d3dlQ0dJWHVTUnpyWGx0NzEtVUY?oc=5",
-          "published_at": "2026-12-14T15:47:56+00:00"
+          "title": "국제유가, 내년 글로벌 원유공급 과잉 전망 등 영향 하락반전 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qOTZocFVGWU9mN1RMamQ0R3I2VUdmejdlbkdOV25rRzNyTmcxUHBqZjQ2MTlvNjRrVTdac0xBb1JhbW03MTRNcExtdWdsMzc5cHlNM2hhOTU4X3RFT004?oc=5",
+          "published_at": "2026-12-15T22:04:29+00:00"
         },
         {
-          "title": "미 달러화 강세…주요국 금리 결정 앞두고 긴축 경로 주시 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycG4xUU9PZWdsUVcxbE5KM21aU09iS2lhejk2M0N5UFpNYmRWeGlaRDMydjVLQW1kNzJwSTVBNXBNa2gzNWFCUmZxMTdpQmthN1ZSR0RfV19hajF0SzQzSDZ5QmEyOGo0TkZ0NC1xZ24?oc=5",
-          "published_at": "2026-12-14T15:17:12+00:00"
+          "title": "유가 내려도 고물가 오래간다…신현송 \"내년 수요 압력 더 커질 것\" - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0alN6b0x0YkdPOGlEQTFqbmE4eklqX2E4TXMtTFNPQmhOZ1NubjZNYU5yUEpnTHNueDRUU3dkOVdiaHk1MVF0dUFXdXN3Xy1XT0RELTc1dzlYRk95VnhqbEJ0LUlGOEg4VV9ZdGwtRFROWVE?oc=5",
+          "published_at": "2026-12-15T21:26:51+00:00"
         },
         {
-          "title": "한국의 수출 1조 달러와 중국차 1,000만 대 수출 [아침을 열며] - 한국일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLTRLUzN3VWNSQW81aVQxMlR5VzVycFFWQnJ4UEVEQjBhejdhMklOSXpBbWlpLXNTamdYV204c0Q0ZlRuVkF5QUJMN3lMS3VkMnFoQTgtUjl4dGt2N19QaTNCN09iaUREcGd5aXFB0gFzQVVfeXFMUEUzUDZidW9TZVk4bXJmcEtsemtOUzdJZmtBVUUzbUNFdmpDbWZ2dkpjR0FCMjNDTUlrbVN2eDUxQmhEQ0Y0YlphR2J0NTNvOTFJLW5ZQllOaWsxNUlLcWVjbEpQVGUwQkVwYnFIamFMMUh4NA?oc=5",
-          "published_at": "2026-12-14T15:00:00+00:00"
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhTlF1RHVqZ3hla0FJazUzRDItSWVmRlpXbmVnTE5fcDlQYmppUXZnMGZwb3VzTjhBOWhBS0k4NlhBNS14b1ZYakRfMzJNYVpHQjBta19xeEdab1nSAWBBVV95cUxOTUdzRU1pWkwyZXMyWmxSZXlyOGVzUENmeVNFWGpIQWg1RG52Q08xQnBVelRnZnFGaTNPLWYyUTZySENVRFBNZFNaOC1kbFM4UmVJMGUyMEEwRHhaR3p1OUw?oc=5",
+          "published_at": "2026-12-15T21:23:50+00:00"
         },
         {
-          "title": "고유가 파고 넘은 경북 경제…수출 368억 달러, 일자리 목표 초과 달성 - 경북TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaYV9CNkFXX19lc2J0Y0tBN0Z2d01FV0gwX2dscFZwX3owUjlUZG91VlBCQVVNX0tnZWpWWUtBUWNTcDMyaFk2TE9XNWRRMy04dVljVHBDYnVBY3JHUTliSkFpbjM?oc=5",
-          "published_at": "2026-12-14T14:42:44+00:00"
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…AI 붐이 물가 자극\" - MTN 머니투데이방송",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weDBZM2ZER25BTHZia05rQjYyTXdybFFmb1I3ekxtWURuaTQydkVTQ1VPMEt2a0szNDJOa0lYTHNPQ0xKeHFMYVhSZDFMcHhVa2NzbzRodVRocHBabUFn?oc=5",
+          "published_at": "2026-12-15T21:05:17+00:00"
         },
         {
-          "title": "농진원, 'K-스마트팜' 260만 달러 수출 - LG헬로비전",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdzlqTWVFZnE5Qk9YTDZQOUVzYmJtc2dGUDEtOGVOSHZVbkxPbUdhemhfNkl4QWZaVmdXcDZOOVJmbVpKazB1QnlCbk5rWTJYYTZSbFRXbGtaY1BndmhadTFCRUN0VE9RcDhONzdwNVBGOW_SAXZBVV95cUxQTTFudGxfM1JvZlFtTG50N1J1N0VwRVFKdTJEVG5Ob282bU9wX196VXJwa2dEcXhud2ltNkNsVlRjb2lDN0VDOUJPVjUtUmpIRGprZ2JLOHhnMXdNSGdQRFdQbGFGUk44X25EUFZucXFDS29tMzhn?oc=5",
-          "published_at": "2026-12-14T12:33:11+00:00"
+          "title": "뉴욕 연은 총재 \"물가 여전히 너무 높아…내년 추가 금리인상 필요\" - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sRGZXRndpZldSM2xMT2JwWkhzMTBfWW56UUpMZW0zTmdFUmhDUW1BR2ozd01XSmZEM1BsVzlwc2Y5NTUxdW1uanM5UGtkRXpRWmxhbEhfWVNubVpQWEpDRmdwY0VnNTg?oc=5",
+          "published_at": "2026-12-15T20:56:01+00:00"
         }
       ]
     },
     {
-      "keyword": "기준금리",
-      "score": 63.21,
+      "keyword": "추가",
+      "score": 76.77,
       "articles": [
         {
-          "title": "캐나다 달러: 캐나다은행, 2028년까지 기준금리 2.75% 동결 전망 - TD Securities - www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdm5lYWNkM0luSUpQbFdRZ0VlZ0RFeXJIV3NlbXdwZjlzaGt1Z19lSGlMYk1xVTYyeWpQSWZTWTVRbkhiZFZ6ck1Hd1RDMGZyeXZEME1BZ0d0LTc0d0pRSE9ieDBVZkNoNGdzQTVyNFEtUG5NVmQ0ekVJZlBJc0FPZTFhMUJXaUNKclhWbVVRVWdZN3dEenZ3NFRmanpHWXdrUTNNVzBWSGlaZG8yR0tDZ0NlTlRaNEdTOVZLNmNIQTNZbkVmdm9iWDJsdXFGUFk?oc=5",
-          "published_at": "2026-12-14T11:28:03+00:00"
+          "title": "차익실현? 원유 인버스 ETN 팔아치운 개미…유가 추가하락 전망 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mcVlOQkd0N0w1S0tISnVhQmNIMUFxUVdUVGtka3o2blMxTzBOQVhDcXA1YnpBMWpRa1RnV3BBOW5qN0tIRUhwRUx6aUNoQ0p4WjJTSDIwUktpcU3SAWBBVV95cUxNb1RuOUZNbkUzMDZITXU1emU2cVZXVTRvcU5NdXhSaVgtZnpLX2JYamQ1R2ZSMC0ybDBqZGY0QnZKNkVVSXZTM2l5QzVVVlNZMk1VR2tldE9kWXgtTFZMVUw?oc=5",
+          "published_at": "2026-12-15T22:00:08+00:00"
         },
         {
-          "title": "기준금리 3.25% 시대…은행권, 연 4% 예금으로 자금 확보 경쟁 - 이지경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53YkhpR2lJZ0dJV3pVanNJa3BUNWtKVGxadmlFMHdiWDhxT09QU0dxUkZDY1VfTk9CRjZsbFhvRkN2QTlyb0xoc0JhOWp6aHBITDVMRjQ1WjQ0cTFzSFdFVnJoUUF4eEFUQ0djellB?oc=5",
-          "published_at": "2026-12-14T09:04:00+00:00"
+          "title": "[N2 모닝 경제 브리핑-12월 16일] 美 증시, 추가 긴축 우려·AI 투자 부담에 일제히 하락…다우 1.62%↓ - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IcU5xWVZLeW9ycEFwQVFEM0JZYmw4a0g4QVdIbUNnVVhHRWotRVg1NGlFRWJiVTgwUnlrWWtENDZJSkZDb1JCV2dueDRuckR0VkpkV2x5TlA3X21RSHc?oc=5",
+          "published_at": "2026-12-15T21:45:00+00:00"
         },
         {
-          "title": "일본 증시, 하루 만에 반등…18일 기준금리 결정 주목 - 뉴스웍스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44Zlg2WWRVdnQyZ2Y1bzhtQk9FNk1JZDV1TWlEaFRodlg5cVVabElXR3dIOUJTTnBCcjJrSFVQYnBDVDVfc1hIM2NrQmxsTmVFNGdfbXozYmVPd25MVlp3UXI1MGVidndTNFAxN01QY9IBc0FVX3lxTFBVZnhwMjRiT25zLVYyV1Zadmc2eU1fWW9EMnNWTFhYRmNNT2hiVjQtTk1JNmJJSlBzN3NwVVJQdHEzNjQteklrTWdqd21XeHQ4bVQ1OFR0ZHZxZFlYZjA1aDcwY3lqdnNFTDJLVFBsYjA5WHM?oc=5",
-          "published_at": "2026-12-14T07:18:24+00:00"
+          "title": "뉴욕증시, 추가 금리 인상 우려에 다우 786포인트 급락 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtVHlkOXhVWFVMRW1MUFdoSmx2dHVkQ0N2R3lPMlhWT3BNclBBbk8yWlNtNUlmcVlteGwzS1pLX3NwQ1JyRFU4c0pQQ1dMWjBhLTg3RlVkdllJdw?oc=5",
+          "published_at": "2026-12-15T21:45:00+00:00"
         },
         {
-          "title": "기준금리 인상에도 은행주 약세…경기둔화 우려에 외국인 매도 - 스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZQVFNMkdMQ21hWjJnNVU2Vl9IampEbGdYWHNkRHVJX2pqcEhkZWVRSFRNWFY2REstMk8zZHhpNjg1eEZZWF8yaklKYndpd29kMWtUUW9GUnB1NXZwNy1fQndVbnlUWnBPMXE4RExWNWdidnc?oc=5",
-          "published_at": "2026-12-14T07:08:44+00:00"
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhTlF1RHVqZ3hla0FJazUzRDItSWVmRlpXbmVnTE5fcDlQYmppUXZnMGZwb3VzTjhBOWhBS0k4NlhBNS14b1ZYakRfMzJNYVpHQjBta19xeEdab1nSAWBBVV95cUxOTUdzRU1pWkwyZXMyWmxSZXlyOGVzUENmeVNFWGpIQWg1RG52Q08xQnBVelRnZnFGaTNPLWYyUTZySENVRFBNZFNaOC1kbFM4UmVJMGUyMEEwRHhaR3p1OUw?oc=5",
+          "published_at": "2026-12-15T21:23:50+00:00"
         },
         {
-          "title": "기준금리 인상에도 은행주 약세… - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LN0V3SWhZMm5zaU9tdUxmT3Fuel9EYzd3UG1RUG5tUVkzX09hbHN5RVBKaUp1RVBBY3hqamkxMW13VE1JZlZHenU3Y1dkT2EzUGc?oc=5",
-          "published_at": "2026-12-14T06:57:49+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "반도체",
-      "score": 60.6,
-      "articles": [
-        {
-          "title": "반도체 수출 1년새 3.6배로… 사상 처음 전체의 절반 넘어 - 동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xc3ZYOWltVFpVekNhMC1NUnpFSEhhTi1MZDh1cGdpWGdiSWNSWEN0dEoySm9PMUdENVRVTjNGXy1zbThDY29BYUpRdG51U1o2c1U3YThSampoeWtzUVhKb2tpVjZqREpqUnRwRXUzOXV3Q3djbEHSAWZBVV95cUxNaVdSTHpkUHNGZUp2cENtYW9MaFEtMHFpQnYyaU8zbEFqdDhUbnN6eGlHX2hVcVhFRkhXNmp6eVFHZWhubmxhOUxLV0FiX2NIbmExSmZHUXFRTTAzd0w2eWdaOGtiYmc?oc=5",
-          "published_at": "2026-12-14T15:30:00+00:00"
-        },
-        {
-          "title": "미중 회담 앞두고 美 반도체·양자 수출통제…中 \"필요한 조치\" - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdWxHVEZsWVdlX2dGNmtsWklPaG1MdldEd2JtQ05qeEVtbTZuVV80RUZRd1pRalZCSTBxWjFzNFlZcnlHdWxsQVN4QWp5eWF0VW9kWU1VZDlIUWJhS0E?oc=5",
-          "published_at": "2026-12-14T15:03:46+00:00"
-        },
-        {
-          "title": "미중 정상회담 앞두고…중, 미국 반도체 기술 수출통제 반발 - news.sbs.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlQ4dXk4RkltR3ROQjQzbzBVeVpxeWhRQ2ZyOXphNFlNRzEyLXhLelRPcHZnTlFSY0tEMXFwS1hBdVhYemYtNUxiaU5Yby1MUGxSWHl5RVRXZlA4cFN0dzZzSmRyRS1vdGE0eXNfb1UtZTMyQ3BvLVFVSGx2TzJZT05vZjduMWU4bG1ZdzI5NA?oc=5",
-          "published_at": "2026-12-14T14:36:23+00:00"
-        },
-        {
-          "title": "11월 ICT 수출 778억9000만 달러 역대 최대…반도체, 전체 수출 절반 돌파 - 헬로티",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBObGpKaTI3MFdQOEFYTElXc21WUFZuUnRZcXBlaEN6ZXBvWmoydUFSQnhqOXpmbUU2bTY2bzBLdXVPNmJvdWJmb1U1MWpwNXFYUzhFcFRDajlIV3Q5WFMw?oc=5",
-          "published_at": "2026-12-14T08:34:40+00:00"
-        },
-        {
-          "title": "반도체 호황 꺾이나? 경기침체 신호등 켜졌다…장단기 금리 2년 만에 역전 - 중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RMlZ5cWFnNzBLYjVXQVFNak13OF9QMU13X2lFNlE2OG1BVWM4RHB4dnZDMmxWUG1lRUFmNnA4eHd4YmVKT0hKa3p2R2w5SFFUMk9ZQ3BR?oc=5",
-          "published_at": "2026-12-14T07:35:40+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "11월",
-      "score": 59.08,
-      "articles": [
-        {
-          "title": "캐나다 11월 CPI 2.4% 상승·전망 하회…加달러 추가 약세 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMUlBeURxZEl0ZGFKekZrS1FNMHluRy0wcThsUTE4RGZKZEFlUWhHU1ZueWU2TDhoYmF4UWQtdHBkVEdLaFFLUWx3OWxXSkdkcFJfSVRodElRZ1Z0d3dlQ0dJWHVTUnpyWGx0NzEtVUY?oc=5",
-          "published_at": "2026-12-14T15:47:56+00:00"
-        },
-        {
-          "title": "캐나다 11월 물가상승률 2.4%…휘발유 가격 하락에 예상보다 큰 폭 둔화 - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qdlJab1ZRQmt0T281SDNKUTVZVzdrRDZiczlxVFVaY0lBdTQtVFFQNGNWZHlfVEVwLU54cUYzRHZMcGo3TGEzLVB3WkZacmtOSWRGTnlrSFQ3VEgyS2Zwek1HN2hlQlkweEE?oc=5",
-          "published_at": "2026-12-14T13:52:00+00:00"
-        },
-        {
-          "title": "2026년 11월 ICT 수출 778억 달러…역대 최대 실적 경신 - 경북구미신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XY0VUX2FSY3R2SmExVFd3bTJ1SkN2NDRwOVpvb2hfM2RMTlhzOV9oOHJ4M0JLSTFqQmdPZlVscTVaTnNuTm1zUUR0bFhzUi1qN3RUakJlZmtQMXJpUUVmbWJaYlBrM3FIVVE?oc=5",
-          "published_at": "2026-12-14T09:39:25+00:00"
-        },
-        {
-          "title": "11월 ICT 수출 778억9000만 달러 역대 최대…반도체, 전체 수출 절반 돌파 - 헬로티",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBObGpKaTI3MFdQOEFYTElXc21WUFZuUnRZcXBlaEN6ZXBvWmoydUFSQnhqOXpmbUU2bTY2bzBLdXVPNmJvdWJmb1U1MWpwNXFYUzhFcFRDajlIV3Q5WFMw?oc=5",
-          "published_at": "2026-12-14T08:34:40+00:00"
-        },
-        {
-          "title": "11월 ICT 수출 778.9억 달러, 역대 최고 실적 달성 - 서남투데이",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KWVJlaEx3MjhPb2xGR2cyb25jMjREcWVYa2ZvazBWWl9qTndOTmFuVG83YTIxR0RfSnZWekVaMmVhMnE0RFVjM3VCVWJvNnZOSXJvSi05bDhIUQ?oc=5",
-          "published_at": "2026-12-14T08:28:55+00:00"
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…AI 붐이 물가 자극\" - MTN 머니투데이방송",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4weDBZM2ZER25BTHZia05rQjYyTXdybFFmb1I3ekxtWURuaTQydkVTQ1VPMEt2a0szNDJOa0lYTHNPQ0xKeHFMYVhSZDFMcHhVa2NzbzRodVRocHBabUFn?oc=5",
+          "published_at": "2026-12-15T21:05:17+00:00"
         }
       ]
     },
     {
       "keyword": "연합뉴스",
-      "score": 58.07,
+      "score": 72.66,
       "articles": [
         {
-          "title": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQlk4cjY2Zk42QlhMQ2Z3MU1oV2lRTWF1VVdfb1VnQUNZTWo0Q1MtQWVwRFl3WktZcWhzbHk3N0FLY0tLV3RoLTRFRFdMemtPLVdLYzN1ajA0MkHSAWBBVV95cUxQcTRrZ05Vc3ZyRUZoUGtieEtYemQtWG1OTmg2VjNybDh5dVEzWXRGQllRNkR5bWo2YW9oZ3VxNWE1U1Q1MVd2RVBJZ0RCVkxGdlpsX3RhUXYtYlNnXy00Mmc?oc=5",
-          "published_at": "2026-12-14T15:51:30+00:00"
+          "title": "차익실현? 원유 인버스 ETN 팔아치운 개미…유가 추가하락 전망 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mcVlOQkd0N0w1S0tISnVhQmNIMUFxUVdUVGtka3o2blMxTzBOQVhDcXA1YnpBMWpRa1RnV3BBOW5qN0tIRUhwRUx6aUNoQ0p4WjJTSDIwUktpcU3SAWBBVV95cUxNb1RuOUZNbkUzMDZITXU1emU2cVZXVTRvcU5NdXhSaVgtZnpLX2JYamQ1R2ZSMC0ybDBqZGY0QnZKNkVVSXZTM2l5QzVVVlNZMk1VR2tldE9kWXgtTFZMVUw?oc=5",
+          "published_at": "2026-12-15T22:00:08+00:00"
         },
         {
-          "title": "미중 정상회담 코앞…中, 美 양자컴퓨팅 수출통제 등에 반발 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jODRwbDJESFA1V3VjQlpMQWlaQWpqb3NfeUtWeGZhOXF4WjRaeFh2WWptdm84cjcwc2F6aGZzWTJMcXhTNG1yaU02U2tGc0NYSGVvQkZtVG1qTDjSAWBBVV95cUxNT1Z4TTVjUnVITzc4Z3ZXcG9LcmJmNTk1cW5kay1SLThjTmJaeVlTUlcxZHZIYXhPQjd3U1A5SE9kWUwxTlBIWUJZSEEwZXlpR3J3SkZUZ3JWWDI2WElMbVc?oc=5",
-          "published_at": "2026-12-14T14:13:23+00:00"
+          "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mS3BJX25kYS1hZEhpSHpreHdyTE9INkM4SEFDYVRnOGxNbExmVTh6Tk93c2E2bHFUcnNZSkJ0Z1FFYnBIYlNiSmtVRURJNzFCQ3VXRXRVeFAxVE3SAWBBVV95cUxQVWpMS3JzNlBJaUNPWDdnVHYxNk5Cb1FsbW8wNTZnUkl2cmgyaUJCbHVMU3hCVGdXZllMOURDVmljN3dveGktQzRXck0zbUU4WnZ6UzljQnVyTS1GWFlCLUE?oc=5",
+          "published_at": "2026-12-15T21:53:45+00:00"
         },
         {
-          "title": "코스피 상승폭 축소에 국고채 금리 장기물은 하락(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNUJJY1RFc0IyVG03eUdIMnJfOTVqcFZXUnJYeXk0NlpHUEItUEVaYS1IaDB3bGNMRFpWVzZEbzF3OVl5UlJYYnZPLVc1dE15YWpRRnV1R1kyelE?oc=5",
-          "published_at": "2026-12-14T08:02:33+00:00"
+          "title": "뉴욕 연은 총재 \"내년 추가 긴축 필요…관세로 물가안정 차질\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhTlF1RHVqZ3hla0FJazUzRDItSWVmRlpXbmVnTE5fcDlQYmppUXZnMGZwb3VzTjhBOWhBS0k4NlhBNS14b1ZYakRfMzJNYVpHQjBta19xeEdab1nSAWBBVV95cUxOTUdzRU1pWkwyZXMyWmxSZXlyOGVzUENmeVNFWGpIQWg1RG52Q08xQnBVelRnZnFGaTNPLWYyUTZySENVRFBNZFNaOC1kbFM4UmVJMGUyMEEwRHhaR3p1OUw?oc=5",
+          "published_at": "2026-12-15T21:23:50+00:00"
         },
         {
-          "title": "월가, 내년 S&P500 8,500선 전망…\"금리인상 종료·기업실적 견인\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rZ0x4LWUwNzlFZnlYVFNJbjlEdUUtbVdsT0lHaW04anVnUldvd21ncVpLeFQyMHY3VVNKMnRFUTRnSF9Sa21YUmhoemd0bFJfQjAxNVVuSVFlQmJvaDBrNEI3X2tHeWM?oc=5",
-          "published_at": "2026-12-14T07:46:00+00:00"
+          "title": "국제유가, 수요 둔화 전망 속 4개월 만에 최저치 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IUmdIdUNzc1VjUXAwSHAyQTZaSFZVbDRiaXRNenZNOTB3WFF5LWJnOW9YdXRocm1KNU9FT3kwTlUxRzE2LWlRcl92YktCb2J6aUV1U1M3QjdIRDNkcklXeElSNVAyWXc?oc=5",
+          "published_at": "2026-12-15T21:08:00+00:00"
         },
         {
-          "title": "[경북소식］10월까지 경북 수출 368억달러…15.9% 늘어 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84cDBlZUhMTFVhMXdfRTg1Y0J5dTJ2aktObW1EMlhueXlfTThwNG5idjRyNzZUeGg3X182VTdKTkJqMm5xWEVaaU1tTUpid3JvWU0tQk4xZ3RHVGfSAWBBVV95cUxQem1ueTM4anMyWFRqbHZvOGVDeFVpdmRVVjFCVW1qLXlkazZIcFdpZjkySHFMWUF4dlotR292NV94ODFzSzU3Wjh5THZ2Sl91MGVIU1ZjdGlPc2l6VzVWWHE?oc=5",
-          "published_at": "2026-12-14T07:43:29+00:00"
+          "title": "국제유가, 수요 둔화 전망에 2% 가까이 하락…4개월 만에 최저 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RYkNxUmUyMDJGaTJ1ZFA5S3dja1VEM2dhdVZUZ3ZySTlOdTFVcUtGTXcwSGM2VkFmM1NnUVVOaTJsaXBuNnBFVnNKTGR4bzdLVzFHZjEzZVBZZUHSAWBBVV95cUxQTHZvbUNmQ1FuTVZVeFU1MG0yUEs3Q1dkOUpXd0FrNTJxVnFXUE9tdkhHcFIyZU95aVI2bmo4Tmc4Q2F0Vm16ekVhMm9vN1VUMTJ0endxU0J0WFljeldXLVE?oc=5",
+          "published_at": "2026-12-15T21:05:59+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "하락",
+      "score": 71.24,
+      "articles": [
+        {
+          "title": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83% - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1N3d3hiUUJOQkVDOTVWazNuUElHWnFhclVNS1ZSN2JSWElaa1loSWxfeXI4MC1uV0p6TnpKckkweEhjRG9ycDJNb1FhSlFGNWF2LXVubjVBbVd0RXJ0SmViaXBNY2NDUlY4aVNYVjZ5OHczR08xcmlBTGZDdmVIdmNn?oc=5",
+          "published_at": "2026-12-15T22:20:42+00:00"
+        },
+        {
+          "title": "국제유가, 내년 글로벌 원유공급 과잉 전망 등 영향 하락반전 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qOTZocFVGWU9mN1RMamQ0R3I2VUdmejdlbkdOV25rRzNyTmcxUHBqZjQ2MTlvNjRrVTdac0xBb1JhbW03MTRNcExtdWdsMzc5cHlNM2hhOTU4X3RFT004?oc=5",
+          "published_at": "2026-12-15T22:04:29+00:00"
+        },
+        {
+          "title": "차익실현? 원유 인버스 ETN 팔아치운 개미…유가 추가하락 전망 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mcVlOQkd0N0w1S0tISnVhQmNIMUFxUVdUVGtka3o2blMxTzBOQVhDcXA1YnpBMWpRa1RnV3BBOW5qN0tIRUhwRUx6aUNoQ0p4WjJTSDIwUktpcU3SAWBBVV95cUxNb1RuOUZNbkUzMDZITXU1emU2cVZXVTRvcU5NdXhSaVgtZnpLX2JYamQ1R2ZSMC0ybDBqZGY0QnZKNkVVSXZTM2l5QzVVVlNZMk1VR2tldE9kWXgtTFZMVUw?oc=5",
+          "published_at": "2026-12-15T22:00:08+00:00"
+        },
+        {
+          "title": "다우 5일째 하락…'금리 공포'에 올해 상승분 다 토해냈다[월스트리트in] - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0xkcUpSNkFMbDVoOFhiMXdjbThrM0pXZ211cGZTb3lFU1A2VEtaXy16RVBQVmF4LU9PWjJMUDBHeXE0UXMtU2xJbGQ1XzdJblItS2xWdXBtQ2d6T0dGcnhTR1k4NHZSYm5ibGRmTmRXUl94enBoVUN0X09FZU1Sdw?oc=5",
+          "published_at": "2026-12-15T21:51:01+00:00"
+        },
+        {
+          "title": "[N2 모닝 경제 브리핑-12월 16일] 美 증시, 추가 긴축 우려·AI 투자 부담에 일제히 하락…다우 1.62%↓ - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IcU5xWVZLeW9ycEFwQVFEM0JZYmw4a0g4QVdIbUNnVVhHRWotRVg1NGlFRWJiVTgwUnlrWWtENDZJSkZDb1JCV2dueDRuckR0VkpkV2x5TlA3X21RSHc?oc=5",
+          "published_at": "2026-12-15T21:45:00+00:00"
         }
       ]
     }
