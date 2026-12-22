@@ -1,311 +1,306 @@
 {
-  "generated_at": "2026-12-21T10:00:56.570791+00:00",
+  "generated_at": "2026-12-22T09:47:42.759216+00:00",
   "source_count": 4,
-  "article_count": 292,
+  "article_count": 384,
   "top_keywords": [
     {
-      "keyword": "수출",
-      "score": 216.89
-    },
-    {
       "keyword": "반도체",
-      "score": 188.14
-    },
-    {
-      "keyword": "환율",
-      "score": 125.94
+      "score": 267.24
     },
     {
       "keyword": "금리",
-      "score": 124.35
+      "score": 182.75
     },
     {
-      "keyword": "경제자유구역",
-      "score": 106.67
-    },
-    {
-      "keyword": "달러",
-      "score": 104.46
+      "keyword": "수출",
+      "score": 160.64
     },
     {
       "keyword": "연합뉴스",
-      "score": 101.85
+      "score": 125.7
     },
     {
-      "keyword": "지정",
-      "score": 80.54
+      "keyword": "내년",
+      "score": 123.2
     },
     {
-      "keyword": "충남",
-      "score": 80.26
+      "keyword": "코스피",
+      "score": 96.01
     },
     {
-      "keyword": "최대",
-      "score": 66.58
+      "keyword": "하락",
+      "score": 95.65
     },
     {
-      "keyword": "상원",
-      "score": 63.12
+      "keyword": "경제정책방향",
+      "score": 81.8
     },
     {
-      "keyword": "한국경제",
-      "score": 62.95
+      "keyword": "물가",
+      "score": 81.6
+    },
+    {
+      "keyword": "환율",
+      "score": 78.83
+    },
+    {
+      "keyword": "인상",
+      "score": 76.18
+    },
+    {
+      "keyword": "수출통제",
+      "score": 70.71
     }
   ],
   "hot_topics": [
     {
-      "keyword": "수출",
-      "score": 216.89,
-      "articles": [
-        {
-          "title": "엔비디아,\"우린 총기 제조사\"…中 수출통제 책임 고객사에 떠넘겨 - 한국일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxMXhVVUFrNDk2WXNjSDJmVGt5WjFGdFJiM1NycTBmUW5Id09DNlVybDF2eHNFZDliS09GYlRYUXVDR0t6YjlxRlhQTFdNSVZ1RFpuZ0NscGkwTDZLbHVnVHRPVGoyZ3lKUld0bUVB0gFzQVVfeXFMUExGd2ZsMGxSVkNCUG9rRnR0bXEySU5ubmtDMkhocVM5U0hLdHRpekRGRk51b255aDZRLUJsODdjdkNiVGl4ZDZKSEd2NnZIaWh3bHM2b2xEZi1reVV4NHNPdFJjLWJDOVZ0UjFhcmVscjV1UQ?oc=5",
-          "published_at": "2026-12-21T09:50:00+00:00"
-        },
-        {
-          "title": "‘중국 바이오 굴기’ 벌써 영향권?…K바이오 기술수출 감소세 - 에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0bmpacDE3R1JLUWZtMTRDTF9TR0NsN094YUdvQVdEYUUtUzRoV0VSWG16SGZRZzJBdy0tSHEzWWM0U3pZWXRBZ1V0VjhydVNLYlhaTXdiNzVOMjQ?oc=5",
-          "published_at": "2026-12-21T09:36:12+00:00"
-        },
-        {
-          "title": "中, 美 AI 칩 수출통제법 상원 통과에 반발 - 전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9idU1OZEVsaUZiZUdKZTZLNG91M3B0aU5XWHlPRl92ODFxX0xsYXowbWpIN1Z3bnRMVXhVUjdYZlhXc0EtSDJfVGRtTm8?oc=5",
-          "published_at": "2026-12-21T09:25:43+00:00"
-        },
-        {
-          "title": "코스맥스엔비티·바이오, 농식품부 ‘K푸드 플러스 수출탑’ 최우수상 - 인더스트리뉴스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4UHJSWm42NTlLZm9jbWN3MXpNZ2ZXVGlTWThCbVQyRk11aC1JXzVDdEg0S0gtcFAzYllEdDNOMHRoUnFydlR4NmJVbXhTdnZQUEM0Q3RBc3BiVWF4MU1UTTlIQ2dLb3VzT0ZINDI0RlB0UQ?oc=5",
-          "published_at": "2026-12-21T09:23:00+00:00"
-        },
-        {
-          "title": "[ESG특집] EU 탄소국경조정 본시행…한국 수출기업, 감축 목표보다 제품 배출량 증명 - 데일리연합",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPTW1vVHhZM0ZiUGZKODN5NUpwbExPXzBHRjlvNWNIRGxTNVo4eTlWdUFrb193cVU4R2hQTnhObTk2UE53cVVpclhTUnRULXlzaFhVelE2VEhOUDA?oc=5",
-          "published_at": "2026-12-21T09:20:03+00:00"
-        }
-      ]
-    },
-    {
       "keyword": "반도체",
-      "score": 188.14,
+      "score": 267.24,
       "articles": [
         {
-          "title": "中, 美상원 반도체 수출통제법 통과에 반발‥\"단호히 조치할 것\" - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SHFVM0t1OS1ydl9UWnRPNGszWkF1OE1ZRGxySTVySWdIZWoxUUNuaHhLY3FZMkNhalJKeDdONlkweDZ6VHk2cjJJTDIyQzQ4UW5FdXlWc0syT1hrOW1TY0ljcXJEVUlmUjhlVWczQWNCS3hLUFHSAXZBVV95cUxQX0xlVmFEV3VnTTlDcHFORm5xZUNGcUxYMjVCM0ZaRm5lcFAwbTYzRFpYRG15WnJMSGZjbFFMS2hoSXpDdFc2TDFONWZoZ3pacnd3Y0s2VksxckRXX0hRZVJ3c21nTnNpMVZMa1haQkZtcTlIcmN3?oc=5",
-          "published_at": "2026-12-21T08:45:48+00:00"
+          "title": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZWlCS2FydFRfclZad1M0TlNwOW0tcFd3MUNBTFNqcmM2ZXpZRU16bjMyMjNzVXBzZVBMUTZPVnBXb1UxaFZFZ2p6eEctRUx1OTloRk80dEc2aVlPWUlMYWFCS3NGUXNGU19JNjI2cnU?oc=5",
+          "published_at": "2026-12-22T09:12:30+00:00"
         },
         {
-          "title": "미 상원, 대중 반도체 수출통제법 통과…K반도체 영향은 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aUxoRExlWWc0M1R0ZVRyNWlXU0YxSnVmRTZvTzNkSndRdDd6NW5oOE83LWR3Q2R0RGk5a3E4eHJyY2xDOTlmOHRSYmMzMVhfb1E?oc=5",
-          "published_at": "2026-12-21T08:45:10+00:00"
+          "title": "美 반도체 수출통제법 통과에 中 격앙 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nbEpBZjFfOGUtY3R4T2V1cHhzQ0pESlZlTnprb1FJdThabXV4Y3lCbmFza3Q3blZtdTBGMHY0WFRkQVR2ZWZlYmkyYjdXLVZOVWM0QndwdldhNlFyeXlvZFBXQlVzR3pKVUU0NA?oc=5",
+          "published_at": "2026-12-22T08:48:05+00:00"
         },
         {
-          "title": "美 반도체 수출통제법 통과…중국 뚫은 K소부장 타격 받나 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfX1BXeXhEWmh6MWdCekY3Q0w1MHFHQVliLWhYUW9FQlJIdU5FOUpqcGg2ekxNU2dhdWhqZk5aMzlLamFyVk9zNnNaRUhIa0JmT1JCeHBUU3NiZw?oc=5",
-          "published_at": "2026-12-21T08:39:53+00:00"
+          "title": "美 '반도체 中수출 통제법' 통과에…中 강력 반발 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSzBFVmpBWnpWb0hpTTFIVWVKNXZxZ2hxS0RCTlF1ckJ2eldISm9tWDRlUlpBbVI5Q1BDTW8xXzFuMWNwLV91NHdUQ0k1SkRjUVh0UFZxMUExZw?oc=5",
+          "published_at": "2026-12-22T08:40:14+00:00"
         },
         {
-          "title": "中, 美상원 반도체 수출통제법 통과에…\"단호히 조치할 것\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lQ3hsX21KUlpxNGFtVUdmM09IX1pOcFFjLURUZlJBY1EyZHNrU01PUmhOWnZmVjZKbWVVaHVYaF9PMHd0cDV0UDMzcHpwSFN0TkFqYlJPeU9sdkxZczhFNGtjNTVIcGs?oc=5",
-          "published_at": "2026-12-21T08:33:00+00:00"
+          "title": "경제계, 내년 경제정책방향 환영…\"반도체 성장세 산업 전반 확산해야\" - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzYVNSbDNqTnIxTy1ydmoyYXl3VXpSVGRaNlkwYTNJX2ZTaXZxSG9GWHg0X2gzd2ExcHp1V2gxZXhjbHJrV28yR1lHaEFqcVV6LWhxV2Vn?oc=5",
+          "published_at": "2026-12-22T08:30:36+00:00"
         },
         {
-          "title": "[이슈픽5] 반도체 수출 237%↑···美 상원 對中 AI칩 통제 통과 - 시사저널e",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zX0ZXRzVJbmFwMWx3NThRbW5XdEtzSVA4aDVVUXFaUkNhUTZaRzFPMlEyUGlqWl85NmY4STJfVzE4NnV6WXJZaERUQ1labmNpWjlLLWxOZEVUcG1KMkJ1cTA5ck1TTjQxaFVuUFlBenQzQQ?oc=5",
-          "published_at": "2026-12-21T08:31:11+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "환율",
-      "score": 125.94,
-      "articles": [
-        {
-          "title": "[매일 금리·환율 브리핑] 12월 21일, 원/달러 환율 5.7원 하락 - 데일리팝",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSTEtXTHFWemxLT0g1RXdNQnZ0Z3pIWkFZcFQzdnNVMWQ3bDZEVTJmSThEdDUwNW5BQ3RnWHQ0cTBvTzF4V2R1V21UOUJZa2dKOW9TSk1yRl90UUVMVV9abkdzOXVXeUp3?oc=5",
-          "published_at": "2026-12-21T09:00:00+00:00"
-        },
-        {
-          "title": "토스뱅크, 금융위서 장외파생 인가…금리·환율 변동 대응력 강화 - FETV",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuVThaRHczaXhBVUFxTnpBNEQ0aTJWdG1EbHJQbzZiUS1tTzRZcjNFcFZmLWxtaUNwakhrX0IwS2M4N214c3YyeUQ4ZWI0eElTMlBlUFRjbmlPb0Z4WUtSOGZzVFBZc05R?oc=5",
-          "published_at": "2026-12-21T08:48:30+00:00"
-        },
-        {
-          "title": "[표] 외국환율고시표 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FaVlRMUY3MlFYbVFxN3dwcjB2MHJDOUxKVHFibFdpNUNtTGtXXzBNVTBJOXNlajJvaVJWQm9tWU5nR0dvUmd1LVRaeFM3NGNoR2c?oc=5",
-          "published_at": "2026-12-21T08:39:02+00:00"
-        },
-        {
-          "title": "원·달러 환율 1,332.4원…반도체 수출 호조에 3거래일 연속 하락 - 산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ERlZWelNMaUxyZ08zeUNHc0daeEZ2ZHhRbHpwendQQ0hjdHdSOGlxZmpOd3BmbXZ6OGhzZDZRelY4NHdMV3MwTTdMN0FrX1kwUHhWNHExUzdDN2pzdGZNY2hTUEJVNF9paW54MnM0QjDSAXRBVV95cUxOSDAyd3BFZnBtZ3c3Rk50MjUtQkVFeXYxSXU2SnFjVzREQS1MTUJkSjM2c2JkRGsza3h0cGpWMl9YeTJBcW5sUVBnVWpvd3FxWEt0M0x0ZndnRXBsYjk0SmRkemh1V2JEWjhvQ1QzS1ZRazc2Zw?oc=5",
-          "published_at": "2026-12-21T08:27:56+00:00"
-        },
-        {
-          "title": "토스뱅크, 인터넷은행 첫 장외파생상품 투자매매업 인가…금리·환율 위험 자체 관리 By 알파경제 alphabiz - Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycWNzbHNBcHJ2eld5MzR3d3dnZ1VDa3pLQ1V3eFFPQUVRMDRJSTgwYXlEUlp4VWRuWVUtenlSczh2Y0lVUFB1S1BCekpQQVFJYnctS05Oa3MzZU0zWW1BOHQ2SWVPcHVfTVNGeUMxNng?oc=5",
-          "published_at": "2026-12-21T08:19:00+00:00"
+          "title": "[2027 경제방향] 반도체 쏠림·고금리 ‘내수회복’ 변수…“탄력적 재정운용 대응” - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YU1JcEtKbTdDcVpiVVpud3BxT2I0RW9UdFE0aUZVaHpzdTFTU3ZXMnVUWTUtZ2JrVFdCV2lsSTFNT0NfMHVGekdjY242S2NHd3JPQXBnWnpZTFpYMVQyTjBPbW1qYmxmbm1qLQ?oc=5",
+          "published_at": "2026-12-22T08:23:42+00:00"
         }
       ]
     },
     {
       "keyword": "금리",
-      "score": 124.35,
+      "score": 182.75,
       "articles": [
         {
-          "title": "IRS 금리 소폭 하락…연말 한산한 분위기 속 소극적 움직임 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NYkV0WE1wWEw1enJTbjZhbkstdXRUQTF4Q0hCaXFnc0gtc3YzTVB5UEJkSWZ1UkZ6ZWdCRXRjUkZmV0VmWnJGMFl3bzFnOVY0NlV5UXBUMGFxLXN3aFVDdkR1VzhETGxzVlhtQ2VLb2HSAXRBVV95cUxNVXQ5NElPMVEtTVJVWDZYMWxqajFmdlowU0FlSVlSLVctdm4yTnV1V1dzMU42Vlk5UHF3dW5CMnVUNzB4N19wZEVlc3RZR01SQ25CMVFSWFppYmk5bEpGN21VWVVWM2hIVjVJLUhlZHFBS0szaw?oc=5",
-          "published_at": "2026-12-21T09:50:29+00:00"
+          "title": "Riksbank 회의록, 2027년 중 기준금리 인상 시사 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iQ3hqY2w4Xy1Odm9UUjVaaGNGVHVtQy1GeHNsVzhKaXRSTTBjQ01ERnRHTEdlb1p1OHBmZ2k1alV3Yk5lRFFPakxqSGk4UVluSVkxQno2b2tKcnY1XzIzLTE4T3dLRVRwNmc?oc=5",
+          "published_at": "2026-12-22T09:16:00+00:00"
         },
         {
-          "title": "금리 뛰자...AA급은 은행으로, BBB급은 시장 밖으로 - 마켓인",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Na1E1ZHg3bFpaNXE0ZUFGX1lVeExWdjB2eDVZOGJvRE9Jb1pqbVBYM1VEMnpCb21QSUN2ZTdfRVZYd0dSd0ZqSTdZSHJqcjBvNWRxREtRaWotVnEzSXdmRzIxX1JwM1kwVmFJanhiV0hQZw?oc=5",
-          "published_at": "2026-12-21T09:34:07+00:00"
+          "title": "AI성장세에 물가 경계까지… \"연준, 내년 두 차례 금리 인상\" - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVEMxVE9xdFpFbUFHb2ZMNVlGY2ZURjgzNjFsV2s0SGtHS2dacUgtWURncWlWNGE0TU1ZQW14eXRGeWo1Tk5JeC0xOFhfVXFCRHZmMVFaYTdBZw?oc=5",
+          "published_at": "2026-12-22T09:11:21+00:00"
         },
         {
-          "title": "구미도서관, 금리단길 카페서 가족과 함께하는 크리스마스 공방 운영 - www.hidomin.com",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pdjdUVG9pLUstZ0FnRUwzMTU0Y1RsZ0loZjlpelFPbDJ0UlQwZkNURHY5V0JCWG5QUUtBY3dfOHcyTUxwVmFXdGRYSGNmYjU3SVB2Z1p4cUV3eFdsbm9QV0d0RjhRRWFDNUE?oc=5",
-          "published_at": "2026-12-21T09:04:39+00:00"
+          "title": "고신용자 카드론 금리 인상…중·저신용자는 오히려 내려 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Rm1kT3NpX3JRb1VkUUo4QWVSUF9TV3N2RWtYUmk0TGVrZDNiMWdnV2NpNE9Td1ZvRkFxX0xieXFHLTFvcDdEVGhrQldOWUtENnRmMUhObVI1UQ?oc=5",
+          "published_at": "2026-12-22T08:49:01+00:00"
         },
         {
-          "title": "[매일 금리·환율 브리핑] 12월 21일, 원/달러 환율 5.7원 하락 - 데일리팝",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSTEtXTHFWemxLT0g1RXdNQnZ0Z3pIWkFZcFQzdnNVMWQ3bDZEVTJmSThEdDUwNW5BQ3RnWHQ0cTBvTzF4V2R1V21UOUJZa2dKOW9TSk1yRl90UUVMVV9abkdzOXVXeUp3?oc=5",
-          "published_at": "2026-12-21T09:00:00+00:00"
+          "title": "인뱅 첫 장외파생 인가 토스뱅크…금리 상승에 커진 채권 리스크, '헤지 카드' 쥐었다 - 위키리크스한국",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WTGM0Y2t0aWRsb0ZjbTJyZllYVlFoNWZReUh3amxPaHJLMmQwcnh1OHZ0Tm9aSFlCSTVKWmpmR3dUZG1xSFQ1S0k2eEVPZ0xZMnljb1Zyc2dMaXdjTkUtY3lIbE50ZmFRamQ2d3pqZms?oc=5",
+          "published_at": "2026-12-22T08:47:22+00:00"
         },
         {
-          "title": "美 고금리 충격파…제록스도 자금난에 '휘청' - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KcGUwMTVRZGExZVZyZjdJcmdNemdkbGxFT3p4M0RCdUNnMWZadW5qVEYtSVZmSXVxTGM0Ul9QaEc5Ql9pVEMxeFo5VjFFSk1LdjdsNnJHakp6UQ?oc=5",
-          "published_at": "2026-12-21T08:57:58+00:00"
+          "title": "코스피 급락에 국고채 금리 일제히 하락…3년물 3.5% 하회 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sTDVtMVFBOTJrNWpCLUIteEpseFJ0Wmpka0N3X1h2VEMtSUduaDdURXMxWWhhZ2NVaVRJNGhvWnhSNExpbTNHNlE0c0g3MVlLNHVFOFlZUXJ6M2JIdzZtVkxsbTNObjd6ME52VThRc07SAXRBVV95cUxOZWFleS1lUEpTcTVDX205NVlCaGlobWd6SGxVMXpEVWZMZmtaZEJud29GMUppZHc3SnowSWZMQ2o0eHljc1JCbWxUb2hrRGdiS3N6VXhFdGppdWk4YjBCVkhUZUNHUk9KU1czYl85UG1KZEs4MA?oc=5",
+          "published_at": "2026-12-22T08:43:26+00:00"
         }
       ]
     },
     {
-      "keyword": "경제자유구역",
-      "score": 106.67,
+      "keyword": "수출",
+      "score": 160.64,
       "articles": [
         {
-          "title": "당진 송산지구 충남경제자유구역 신규 지정안 포함…수소융복합산업 특화지구 육성 - 타파인",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qai1rcmYyNnJwZ2RKOEtfLTZwR3RKcU14MVhuR2FnVG9zQ29Wb0J4al93NUZKVW1mS25DNUpSZy1zMW1rU0didnpsV18zNWw3NFpIYUctamY?oc=5",
-          "published_at": "2026-12-21T09:53:10+00:00"
+          "title": "경북 딸기 수출 1년 새 두 배…포도 잇는 수출 효자품목 부상 - 매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYY29iOENXbFpYX0JDR3U3NFdPODcyd0w1TVJ4eU5nYkJMM25DVzRSMml2QkEzbTdPSzZLSVlvOXZTSVc5VGdnRDdXZ2kyam1iTWVxc2FwTkxRTnpNUzRNWEVR?oc=5",
+          "published_at": "2026-12-22T09:19:39+00:00"
         },
         {
-          "title": "충남, 12년 만에 경제자유구역 지정…천안·아산·서산·당진 253만 평 - 시사매거진",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FbXlrR2k4MTlxMy1ERGZ1ekFsb3RZcDhyWjNDQV9OUmJMWHhmNzNYSU1iT0JkUUpQV1dqY3Iwd0hSQlRUZ3o2bDFySWg4el96RjVxLW1lLXhFVjNmYzFOeEp3?oc=5",
-          "published_at": "2026-12-21T09:15:41+00:00"
+          "title": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZWlCS2FydFRfclZad1M0TlNwOW0tcFd3MUNBTFNqcmM2ZXpZRU16bjMyMjNzVXBzZVBMUTZPVnBXb1UxaFZFZ2p6eEctRUx1OTloRk80dEc2aVlPWUlMYWFCS3NGUXNGU19JNjI2cnU?oc=5",
+          "published_at": "2026-12-22T09:12:30+00:00"
         },
         {
-          "title": "12년 만에 되찾은 ‘경제자유구역’ 충남 북부권 첨단산업 벨트 구축 시동 - 충청투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14eHBweHMzMFNuYkx1T200ZUlidzMtSThOWFcwSElKb0xRV2tvcGdFV3J1djJQTi1xVVhpdGN6T1dVUnJ3Ui1ManByeFBKRmItRm9WVHpaVllFTXNtdzFYdU1Ia19ieG9JS21pVXJ3?oc=5",
-          "published_at": "2026-12-21T09:00:00+00:00"
+          "title": "김천농협, ‘K-푸드+ 수출탑’ 최우수상 수상 - 농민신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xODh1MjRaQzhpak9saVNTT211c3VNRXZLLTlWdWdiX09ranMycmVSWTZyRzY2bDEzb05Pd3J6N3dQdW1LTmczWGhsU2tGd2t2R1dZWHg0UVFCUQ?oc=5",
+          "published_at": "2026-12-22T09:12:00+00:00"
         },
         {
-          "title": "충남 미래 100년 이끌 경제자유구역 지정 - 누리일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40MENmUkkycDVYeFk3cldDNi1ibGgzd2xxbGw4cnZUcmQxWk5vem1mUkpfWjBuV1lieVZjNGwtR1ZrcmVtZVRIT0VVbTJNTHp4elpMMzR4UUJqMnM?oc=5",
-          "published_at": "2026-12-21T08:50:09+00:00"
+          "title": "무협 \"2027 경제정책방향 환영…수출 1조 달러 안착 기대\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mVHBxMTlYbk4wdjN5MGN3NExqeW95QXlmSmlha3h4TmRmbEFCSjJLQmZ6RnhTdWcybW8tcjZWeUwxb1BnZTZlUHp2Rkw1cnRnTFV5akwzNmdBanR1TGpEXzJ3d0p1TDAwRWZzVdIBckFVX3lxTE51UDFsVkd5Z1ZqYlpqcUttTzU3SWtlME1RV0ZvNl9heEVsSE50MU9NS2g0cEdIZk1GNm9BZmNDNVBkZGFlUHV2UVAxUjdKV01YcjhtcWNMUnZ0T0ROQ3NOdnFWZkR2VmFXRmZlVk13Zkd3Zw?oc=5",
+          "published_at": "2026-12-22T09:09:46+00:00"
         },
         {
-          "title": "충남경제자유구역 12년 만에 부활…박수현 ‘글로벌 첨단산업 거점 육성’ - 공뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lOW9iVHVhQXNNbmlKTkhTdHVBQjdFc0lWNjI3Rmotb1AyY3BTc0RQZXZJbERTbUE2UGJiRWNxMTJyVS1STTZvblFLY3VlTjJ5R1hRSjB1eXh0RVZoZkhvSkVGWmN4bFpkbUthaw?oc=5",
-          "published_at": "2026-12-21T08:44:27+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "달러",
-      "score": 104.46,
-      "articles": [
-        {
-          "title": "대전·세종·충남 지난달 수출 181.4% 증가…전체 284억 4000만 달러 - 대전일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwUk1hN29tbkx2elhwOGhkcnA4NmpaTU85cTU2SmRycGk3OWJEeVlNSW5sX3hiQ2E2M01BTTBINDc3VmxLZmpDOERUeUxrNUw2czcxOVBQRWJTVUZYam53QmFteFFFZFhzTVUxWGNDRdIBc0FVX3lxTE9XM25UNXREQ2lYZUtPUU9qQU9iblJXTVU0NjQ4SmZPUnBPVlBFY2hjYkM2Uzk5X1JsT2VCUUdRZ1FBWk54dmxnWWxrOFFuUFF0aVBKVjYxRTZLdnRJRExudnMxaVZoaTMzaWJjekhQSjFHXzg?oc=5",
-          "published_at": "2026-12-21T09:14:00+00:00"
-        },
-        {
-          "title": "[매일 금리·환율 브리핑] 12월 21일, 원/달러 환율 5.7원 하락 - 데일리팝",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSTEtXTHFWemxLT0g1RXdNQnZ0Z3pIWkFZcFQzdnNVMWQ3bDZEVTJmSThEdDUwNW5BQ3RnWHQ0cTBvTzF4V2R1V21UOUJZa2dKOW9TSk1yRl90UUVMVV9abkdzOXVXeUp3?oc=5",
-          "published_at": "2026-12-21T09:00:00+00:00"
-        },
-        {
-          "title": "구미 1~11월 수출 435억6200만 달러…13년 만에 최고 기록 경신 - 경북일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BLS1YRHcxaVlxZDhVWTRQTHMxYlNEVW96SnFnUXdfcjNWRWR5c011aXJKdHRwbDZ6MGVJLVlPSXp5SXhOZ3NwcmI0QnF2MUx3a3FPdlBUZ0IzNUUxLXRWNVM1TjhoaHA4NDY4UFpZVQ?oc=5",
-          "published_at": "2026-12-21T08:55:08+00:00"
-        },
-        {
-          "title": "원·달러 환율 1,332.4원…반도체 수출 호조에 3거래일 연속 하락 - 산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ERlZWelNMaUxyZ08zeUNHc0daeEZ2ZHhRbHpwendQQ0hjdHdSOGlxZmpOd3BmbXZ6OGhzZDZRelY4NHdMV3MwTTdMN0FrX1kwUHhWNHExUzdDN2pzdGZNY2hTUEJVNF9paW54MnM0QjDSAXRBVV95cUxOSDAyd3BFZnBtZ3c3Rk50MjUtQkVFeXYxSXU2SnFjVzREQS1MTUJkSjM2c2JkRGsza3h0cGpWMl9YeTJBcW5sUVBnVWpvd3FxWEt0M0x0ZndnRXBsYjk0SmRkemh1V2JEWjhvQ1QzS1ZRazc2Zw?oc=5",
-          "published_at": "2026-12-21T08:27:56+00:00"
-        },
-        {
-          "title": "환율 숨 고르기에도 유가 80달러대, 외식 물가 오름세 지속 - 센머니",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuQS1STWVhN29EY080bnNYV01vVUh0Qk5sbXlKOE1NeVdUUVNVVzBFOGFLV3NWUHZQVlc0SDhxQWM0bklBSU4tV1g5YTZINzJ1MkQwTDRNWFVFeTh4akdzUjJjZnhYZUN5T1lQUA?oc=5",
-          "published_at": "2026-12-21T07:52:00+00:00"
+          "title": "美 반도체 수출통제법 통과에 中 격앙 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nbEpBZjFfOGUtY3R4T2V1cHhzQ0pESlZlTnprb1FJdThabXV4Y3lCbmFza3Q3blZtdTBGMHY0WFRkQVR2ZWZlYmkyYjdXLVZOVWM0QndwdldhNlFyeXlvZFBXQlVzR3pKVUU0NA?oc=5",
+          "published_at": "2026-12-22T08:48:05+00:00"
         }
       ]
     },
     {
       "keyword": "연합뉴스",
-      "score": 101.85,
+      "score": 125.7,
       "articles": [
         {
-          "title": "中, 美상원 반도체 수출통제법 통과에…\"단호히 조치할 것\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lQ3hsX21KUlpxNGFtVUdmM09IX1pOcFFjLURUZlJBY1EyZHNrU01PUmhOWnZmVjZKbWVVaHVYaF9PMHd0cDV0UDMzcHpwSFN0TkFqYlJPeU9sdkxZczhFNGtjNTVIcGs?oc=5",
-          "published_at": "2026-12-21T08:33:00+00:00"
+          "title": "춘천 세계태권도품새선수권 경제효과 110억원…후속 사업 추진 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTbThZd3NfLXdzM0tNZWVoMHhISi1OekU2N2UtcjZwa05qQTdka21aWWpteERSTmRpNGMzeGVOekFuSmtFYkt4SDJOa0RRLWNkRFVtRGxmT0ZVZknSAWBBVV95cUxQdm9TazZ0T1JFc0hwWUltcy13d1BHX0g4c3E4NGFsRDZVckNyeHhsbDB1MVRhNW04eWI5NnN2ODJ3YTFkajRqN01teWxhRHpKS0k4S0NEVDFZa3RBbjQzTUY?oc=5",
+          "published_at": "2026-12-22T08:41:36+00:00"
         },
         {
-          "title": "천안·아산·당진·서산, 경제자유구역 지정…\"미래성장동력 확보 전기\" - 연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tbkNGTDd3TEM0a3BBNzVBM24wOTFSTnFzZHI0VzZzQlIwRnd4ckVTak1WLVowTk15M2FvQ2FIenNDTkppT2RJTEliMTVmNGlhUXRjUWlNYUoxWXdVU3NiQVNNR3o0UDQ?oc=5",
-          "published_at": "2026-12-21T08:23:00+00:00"
+          "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KLVF0VEdfVTFLQi1wZG5QZ05aTTJkWjlHOFNFOXJJbEFmSndZQ2tzS3l0TzVpUVNPbUlMcDlRXzc2aC1PUGRreHdJTHFmdmxRYzZNdlI0d1YycjQ?oc=5",
+          "published_at": "2026-12-22T08:25:05+00:00"
         },
         {
-          "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TzF3TElNQ2xlU3poNHZKdWdJUjlIclU2eWZwdm1qaHpfeGJkMHRWa3diV3F3cnRnQlFrb0lSVzNZcU9iMXpuRkx2bmhHbjNLd3MtVlQtTDVDMGvSAWBBVV95cUxOYllqdHBHVmZWQkNaOGlnb3FFYUNIci15cEhySjlMTDFwV2dUY1JwWlBrSFFrMjZrejRWTmpPNlBxa282bldGN3d5N2l5TzlyeWxKekdZMFVDajN3eFZYY3M?oc=5",
-          "published_at": "2026-12-21T08:16:19+00:00"
+          "title": "여수시, 2027 세계대표자대회 수출상담회 참가 기업 모집 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XY05jVG5qb0g1Wmo2TFB3YUpfYkVSOEZKZG9Xc2NRRmsyb1NuNTFJRlNaY1UwaFRoUTZMN2JQNEVuLWtnSl9JZmhsQzJLeDdabTNUSlk5OVJwMVHSAWBBVV95cUxPQWRnNi1tQ2NTYTdFSlFWVG5iYUZ4eVUtSTgxZUllR2l6aGdPTDNWX0I3YzZaOGZqV0dVTGVULWRSOFhIME5EM3ZEalFqTXNlVGZta2VVdGg4SGtNOE9Td0Q?oc=5",
+          "published_at": "2026-12-22T08:08:34+00:00"
         },
         {
-          "title": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qMTRxemk1bFR6SThILVJyOU5wM3pPYmxQYUlyQ1hibjRaeTBFY0lpUHlyMVNYcXYyX3JGeFV4SngxVXNRaXFCZVVTSV9XWVBUYmhXNmRTQXRlLVk?oc=5",
-          "published_at": "2026-12-21T08:02:19+00:00"
+          "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNDg1UU81cThIVVNDQlplQXJhY2NrYWFxYl81ZWtTM1o4a2JoTWpoSUp4R2hvRHlVVE5BbXdRc0Vpd2ZCMFh5MGhyeHFvVWVqcXRteFliMDhpa0k?oc=5",
+          "published_at": "2026-12-22T07:48:33+00:00"
         },
         {
-          "title": "박순철 울산경제일자리진흥원장 후보 인사청문회…전문성 검증 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16U01JTlFIX0U5a21GYnZKcFppUXpKUmJwS1dnTU1taGgwbEdTd2lnNnY3YW9feGlqYTVtamxGQk9kZ2psM3ZzbVpLbURRNndlM2F0NEZPMDVLZlXSAWBBVV95cUxOWDBDS2Q4d1JjZnJhVWZmQTVBeWZTTjEyZGQ1alhIQXRRSThjYXJ2RVdXQm5qUmExVG93YnAyUjdtTk93NWM3VnVHVk9KekVnbjNwVjVrb0QtQTVLYXAwX3Q?oc=5",
-          "published_at": "2026-12-21T08:01:25+00:00"
+          "title": "[경제스냅] 에잇퍼센트, 3개월 연속 흑자…RWA 등 신사업 확장 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XTHJINnNJMTZ2dTVSQ1ZxekRVam5kVjBTYXVlQS16d2VaWXA0a3MwTmU5ZXVCWXZGdFdXVnAwT1lDeDVsM3dZV2pVUng2WTM5Q0FleGtDc0JfMUnSAWBBVV95cUxPUVNtbEZRRjlLV0hWekQ4VEJTSk5lNHhGeUxHMTZuVWJvVE9GOW4yVFhKbklPQUZUT0I1TXI1UC1zdzRjWHF3eWNDOUNvZDFhazlBZm81YXF5WGtIbV9mbnc?oc=5",
+          "published_at": "2026-12-22T07:40:02+00:00"
         }
       ]
     },
     {
-      "keyword": "지정",
-      "score": 80.54,
+      "keyword": "내년",
+      "score": 123.2,
       "articles": [
         {
-          "title": "당진 송산지구 충남경제자유구역 신규 지정안 포함…수소융복합산업 특화지구 육성 - 타파인",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qai1rcmYyNnJwZ2RKOEtfLTZwR3RKcU14MVhuR2FnVG9zQ29Wb0J4al93NUZKVW1mS25DNUpSZy1zMW1rU0didnpsV18zNWw3NFpIYUctamY?oc=5",
-          "published_at": "2026-12-21T09:53:10+00:00"
+          "title": "AI성장세에 물가 경계까지… \"연준, 내년 두 차례 금리 인상\" - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVEMxVE9xdFpFbUFHb2ZMNVlGY2ZURjgzNjFsV2s0SGtHS2dacUgtWURncWlWNGE0TU1ZQW14eXRGeWo1Tk5JeC0xOFhfVXFCRHZmMVFaYTdBZw?oc=5",
+          "published_at": "2026-12-22T09:11:21+00:00"
         },
         {
-          "title": "충남, 12년 만에 경제자유구역 지정…천안·아산·서산·당진 253만 평 - 시사매거진",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FbXlrR2k4MTlxMy1ERGZ1ekFsb3RZcDhyWjNDQV9OUmJMWHhmNzNYSU1iT0JkUUpQV1dqY3Iwd0hSQlRUZ3o2bDFySWg4el96RjVxLW1lLXhFVjNmYzFOeEp3?oc=5",
-          "published_at": "2026-12-21T09:15:41+00:00"
+          "title": "내년 경제정책 '민생 중심'…성장 온기, 일자리·금융·주거로 확산 - 한국방송뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQ2VFVndWVDczUFREbW5IOGJLRzBXazRfd2trcWdmUVFRbWRrNFdkWjJKMDdIS05oclh6STRwVDZJcW9ROU9FVEczTmpFbmpLckp6TGdXWFAzMm9MQUE?oc=5",
+          "published_at": "2026-12-22T09:04:48+00:00"
         },
         {
-          "title": "충남 미래 100년 이끌 경제자유구역 지정 - 누리일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40MENmUkkycDVYeFk3cldDNi1ibGgzd2xxbGw4cnZUcmQxWk5vem1mUkpfWjBuV1lieVZjNGwtR1ZrcmVtZVRIT0VVbTJNTHp4elpMMzR4UUJqMnM?oc=5",
-          "published_at": "2026-12-21T08:50:09+00:00"
+          "title": "정부, 내년 성장률 전망치 3.9%로 상향…경제정책 무게중심 ‘민생’으로 - 산업일보",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FaDJSUzdGblZGMmJNY2h6eU5RWXo2Z1FBNTJrM19uNy1oZTBWTGQtV0V3NkVSRUZXXzdYc3BaWk5Hajc3?oc=5",
+          "published_at": "2026-12-22T09:00:09+00:00"
         },
         {
-          "title": "충남경제자유구역 지정…4개 지구 8.36㎢ 비수도권 최대 규모 - BBS불교방송",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sWm93amhyUkhlallLbUo3MGtudmZ2eVVnQWlTM3RiRFRjZ3gyYWtha2NzZ2JQMmNnTTU4cWI0UVVtQ3UtZmdCN2xIUVFsQnNxQW5rdEZweHNDdWt3TUowU3NrMjN1T08wTVlz?oc=5",
-          "published_at": "2026-12-21T08:33:25+00:00"
+          "title": "정부, 내년 성장률 3.9% 전망…민생 안정에 50조원 투입 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xaEtuSEp1U2J0eUZsaERoMk51RDVrR0YwZFo4UFd3YXRPSVotaTZlenl0ZHBtcjdNUzF0MllvQmo5TjBkLXFGdVNrMEhlSzVGOGx6aTVLY183dENPdVFCa1o4eldlaEFtX2M3eEhYUS3SAXRBVV95cUxOVk1OR1RvUVkyT3EybFdRUHh3azhFbGExU3A0MVRpYzd6WDdmVTJtUmhQT0doTDUyYXhYcnZBZnJWZmJKX1ZZemZ5eG11eFFSdlhlZEdTcG96Mk5JTmZfdmFDbFNEUHpJcTZIZDl2XzF2ZXBabA?oc=5",
+          "published_at": "2026-12-22T08:58:30+00:00"
         },
         {
-          "title": "달리는 말에 날개, 충남에 ‘경제자유구역’ 지정…비수도권 최대 규모 - 서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1MjloZkpyMUR1QUVBT1dCaXhHeHM2cHBmQ3VhZDJWdzBaRE90Qzl0aWl0cEZkSmdKTkFYaEZnSFdNQmJYamtyTkVMWHVvREgzdksyZ2VMUDM4Xy11Y2plT3FGQXpJOUZsUlFCaUs0NA?oc=5",
-          "published_at": "2026-12-21T08:29:43+00:00"
+          "title": "한은 \"中 내년 4%대 초중반 성장…수출 둔화·부동산 부진\" - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sRUN4RFpkdUdJeFozYmxrYUZQeE42UnFZZ3NOUE1vNXdWYmtPaHZsWHB3VkI2Z2Z6OFlMQ1dQQXdpUVhFb2xCNlRzQS04SGxGcHotY0YxclNUek1WMHc?oc=5",
+          "published_at": "2026-12-22T08:47:41+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "코스피",
+      "score": 96.01,
+      "articles": [
+        {
+          "title": "코스피 급락에 국고채 금리 일제히 하락…3년물 3.5% 하회 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sTDVtMVFBOTJrNWpCLUIteEpseFJ0Wmpka0N3X1h2VEMtSUduaDdURXMxWWhhZ2NVaVRJNGhvWnhSNExpbTNHNlE0c0g3MVlLNHVFOFlZUXJ6M2JIdzZtVkxsbTNObjd6ME52VThRc07SAXRBVV95cUxOZWFleS1lUEpTcTVDX205NVlCaGlobWd6SGxVMXpEVWZMZmtaZEJud29GMUppZHc3SnowSWZMQ2o0eHljc1JCbWxUb2hrRGdiS3N6VXhFdGppdWk4YjBCVkhUZUNHUk9KU1czYl85UG1KZEs4MA?oc=5",
+          "published_at": "2026-12-22T08:43:26+00:00"
+        },
+        {
+          "title": "원·달러 환율, 코스피 급락에 반등해 1339.3원 마감...6.9원↑ - 베타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLUNEdVNvS3RJOUlQdUVHSW9udk5acDNRTkVpWkgtRTJCMTV4X203QjcwUmhZSXhmQ1RBenc3SXFnVU9LVGhkUlVuN2N6a2JqdV9ZNmo1cFQxMXFla0RlX1RwTnE?oc=5",
+          "published_at": "2026-12-22T08:42:16+00:00"
+        },
+        {
+          "title": "[1222마감체크] 코스피, 美 반도체 수출통제 우려에 2.21% 급락... 5200선 붕괴 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BV0NlY0tQVlNZM2dNM1FJSVRSSXE3TEVGV1hsZHl6aV85QXljbW13eG5aVjRJS1ZoMzhvOEtYZU5hQWtONVM0Z3BJZmtOT3ItQnRHZXBnaktIQjBvdkk4QWttYlRCZXVyUE9ScGczS1dvVkw0VEE?oc=5",
+          "published_at": "2026-12-22T08:10:07+00:00"
+        },
+        {
+          "title": "[마감시황] 코스피, 대중 반도체 수출규제 여파에 2.21% 하락…외국인·기관 매도 - 한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ScmxLNl9TSk43QVdOQWVVV0o2TmtVV2NHU0RPTF9pWU9GcldMaUJRMHNmTEc2ck1CM3NHSFREOVVDaGVpSmRBdThlaGx0REVmeml6eHpjOFJmY3BGa0ctQTRyV1ZFam5JM3ZfbmxySnVaUQ?oc=5",
+          "published_at": "2026-12-22T07:58:01+00:00"
+        },
+        {
+          "title": "코스피 2.21% 급락…美 반도체 수출 규제에 외국인 1.1조 팔자 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zc1dFcXFvVk5jd3hBT2FSaTVSTUY2SVROdzN0VjJnTDV3dVFjMjlZRzJyVVRZUmtTVVFCanhpWkcyR0FhTkE1S2xWTWxtYVZ2eElJNWJNQzZJYmthcV9KTDV5U2RsQ01zTXhFTVoxUFrSAXRBVV95cUxPY2l1b0V4S1dEU0Q5UEh3OWtJQ1hRTTJPaXF5RktYUzRWNmpWQnRyZ0F2T2JBSk5JWUJkbGZxX2N1RkU5ZmtaRVhfSVc2aUQ2Q1JwU2ZLRDdXcVhGeEhFNmJOSTYtNVBTendHUUtxVU5aWWtVTw?oc=5",
+          "published_at": "2026-12-22T07:36:40+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "하락",
+      "score": 95.65,
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZWlCS2FydFRfclZad1M0TlNwOW0tcFd3MUNBTFNqcmM2ZXpZRU16bjMyMjNzVXBzZVBMUTZPVnBXb1UxaFZFZ2p6eEctRUx1OTloRk80dEc2aVlPWUlMYWFCS3NGUXNGU19JNjI2cnU?oc=5",
+          "published_at": "2026-12-22T09:12:30+00:00"
+        },
+        {
+          "title": "코스피 급락에 국고채 금리 일제히 하락…3년물 3.5% 하회 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sTDVtMVFBOTJrNWpCLUIteEpseFJ0Wmpka0N3X1h2VEMtSUduaDdURXMxWWhhZ2NVaVRJNGhvWnhSNExpbTNHNlE0c0g3MVlLNHVFOFlZUXJ6M2JIdzZtVkxsbTNObjd6ME52VThRc07SAXRBVV95cUxOZWFleS1lUEpTcTVDX205NVlCaGlobWd6SGxVMXpEVWZMZmtaZEJud29GMUppZHc3SnowSWZMQ2o0eHljc1JCbWxUb2hrRGdiS3N6VXhFdGppdWk4YjBCVkhUZUNHUk9KU1czYl85UG1KZEs4MA?oc=5",
+          "published_at": "2026-12-22T08:43:26+00:00"
+        },
+        {
+          "title": "[마감시황] 코스피, 대중 반도체 수출규제 여파에 2.21% 하락…외국인·기관 매도 - 한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ScmxLNl9TSk43QVdOQWVVV0o2TmtVV2NHU0RPTF9pWU9GcldMaUJRMHNmTEc2ck1CM3NHSFREOVVDaGVpSmRBdThlaGx0REVmeml6eHpjOFJmY3BGa0ctQTRyV1ZFam5JM3ZfbmxySnVaUQ?oc=5",
+          "published_at": "2026-12-22T07:58:01+00:00"
+        },
+        {
+          "title": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNDg1UU81cThIVVNDQlplQXJhY2NrYWFxYl81ZWtTM1o4a2JoTWpoSUp4R2hvRHlVVE5BbXdRc0Vpd2ZCMFh5MGhyeHFvVWVqcXRteFliMDhpa0k?oc=5",
+          "published_at": "2026-12-22T07:48:33+00:00"
+        },
+        {
+          "title": "美반도체 수출통제법 불똥튈라···코스피 2.21% 하락 5173 마감 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yU0J2OU5FeVo3MDMwT21PNHRUek9fOGxtRXd1cVJmN3FfbENkX2cxSExRZlFLblpxT3NrTVhwTHdUUTBUaVJHWWFRamxMeVQ4ejZObzhfQzM2MVF0c0VlcHdmalo4aV9qd1E?oc=5",
+          "published_at": "2026-12-22T07:29:15+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "경제정책방향",
+      "score": 81.8,
+      "articles": [
+        {
+          "title": "[종합] 경제계, 2027 경제정책방향 환영…\"성장 온기 산업 전반으로\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wbnNtUFdWZUlTcGhQWVRtSUU0VnRESUJoMFBuT3BVajFKZW1TMUZ5d0ZaMkpVTVdfS291bU9qVDFJd0tLUElKd0M3VHNUc0xaVkY2S0QtU2h2YWFV?oc=5",
+          "published_at": "2026-12-22T09:18:00+00:00"
+        },
+        {
+          "title": "무협 \"2027 경제정책방향 환영…수출 1조 달러 안착 기대\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mVHBxMTlYbk4wdjN5MGN3NExqeW95QXlmSmlha3h4TmRmbEFCSjJLQmZ6RnhTdWcybW8tcjZWeUwxb1BnZTZlUHp2Rkw1cnRnTFV5akwzNmdBanR1TGpEXzJ3d0p1TDAwRWZzVdIBckFVX3lxTE51UDFsVkd5Z1ZqYlpqcUttTzU3SWtlME1RV0ZvNl9heEVsSE50MU9NS2g0cEdIZk1GNm9BZmNDNVBkZGFlUHV2UVAxUjdKV01YcjhtcWNMUnZ0T0ROQ3NOdnFWZkR2VmFXRmZlVk13Zkd3Zw?oc=5",
+          "published_at": "2026-12-22T09:09:46+00:00"
+        },
+        {
+          "title": "재계, 2027년 경제정책방향 긍정평가…석화·철강 지원 확대 주문 - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnVIcEhWeVFRQ0Nib245UllEYVdCRmhfcmR0OUZIOXBPa2NPcmRQaEhkMmpyNHZONTJWZGl0MV9kcVRsRVB2RVkxZHNOMVdMOHRwdFFLcHpQWWxHODMwaUhobjJmR2EySjVIczVHUHlSTlhiSVZBQm5xRWF0cnVrRzV1U2_SAZgBQVVfeXFMTWwtbEVBSEF0YW03UnI5cmZLTi1aOFlSZzlrdGFnU1R3ME9kVDIxRDI0U1RVYkExckFzNnRvenFWN2hic2F3emwtMDUwR3VoVzQ4blZNbVhiY2R5MERuYTNLTXlGaUpLeFlrQjJtRVhjTjdLSGx6dWhJX3dyaENHZVlGT1U0TGJwLWFqejNkMUluOFFBdGlRYTA?oc=5",
+          "published_at": "2026-12-22T08:40:00+00:00"
+        },
+        {
+          "title": "경제계, 내년 경제정책방향 환영…\"반도체 성장세 산업 전반 확산해야\" - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzYVNSbDNqTnIxTy1ydmoyYXl3VXpSVGRaNlkwYTNJX2ZTaXZxSG9GWHg0X2gzd2ExcHp1V2gxZXhjbHJrV28yR1lHaEFqcVV6LWhxV2Vn?oc=5",
+          "published_at": "2026-12-22T08:30:36+00:00"
+        },
+        {
+          "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KLVF0VEdfVTFLQi1wZG5QZ05aTTJkWjlHOFNFOXJJbEFmSndZQ2tzS3l0TzVpUVNPbUlMcDlRXzc2aC1PUGRreHdJTHFmdmxRYzZNdlI0d1YycjQ?oc=5",
+          "published_at": "2026-12-22T08:25:05+00:00"
         }
       ]
     }
   ],
-  "errors": [
-    {
-      "source": "https://news.google.com/rss/search?q=FOMC+OR+CPI+OR+%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC&hl=ko&gl=KR&ceid=KR:ko",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
