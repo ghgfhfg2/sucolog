@@ -1,303 +1,303 @@
 {
-  "generated_at": "2026-12-31T10:07:00.353562+00:00",
+  "generated_at": "2027-01-01T10:37:48.389765+00:00",
   "source_count": 4,
-  "article_count": 375,
+  "article_count": 384,
   "top_keywords": [
     {
       "keyword": "수출",
-      "score": 192.94
+      "score": 367.27
     },
     {
-      "keyword": "물가",
-      "score": 147.98
+      "keyword": "세계",
+      "score": 158.39
     },
     {
-      "keyword": "올해",
-      "score": 117.56
-    },
-    {
-      "keyword": "금리",
-      "score": 109.74
-    },
-    {
-      "keyword": "내년",
-      "score": 101.29
-    },
-    {
-      "keyword": "만에",
-      "score": 97.25
-    },
-    {
-      "keyword": "FOMC",
-      "score": 87.81
-    },
-    {
-      "keyword": "연합뉴스",
-      "score": 87.44
-    },
-    {
-      "keyword": "인상",
-      "score": 86.54
-    },
-    {
-      "keyword": "한국경제",
-      "score": 86.33
-    },
-    {
-      "keyword": "최고",
-      "score": 86.27
+      "keyword": "최대",
+      "score": 136.91
     },
     {
       "keyword": "달러",
-      "score": 86.05
+      "score": 135.27
+    },
+    {
+      "keyword": "4위",
+      "score": 122.16
+    },
+    {
+      "keyword": "금리",
+      "score": 111.87
+    },
+    {
+      "keyword": "반도체",
+      "score": 109.67
+    },
+    {
+      "keyword": "역대",
+      "score": 108.3
+    },
+    {
+      "keyword": "새해",
+      "score": 91.09
+    },
+    {
+      "keyword": "연합뉴스",
+      "score": 82.56
+    },
+    {
+      "keyword": "1조",
+      "score": 78.61
+    },
+    {
+      "keyword": "작년",
+      "score": 77.3
     }
   ],
   "hot_topics": [
     {
       "keyword": "수출",
-      "score": 192.94,
+      "score": 367.27,
       "articles": [
         {
-          "title": "인도네시아, 엔비디아 반도체 우회 수출 의혹 일축…AI 인프라 확충 속도 - 제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nanZyMnRIVm1jQ2loeld3b0ZGT2ZzMFRVSzUzWS1BcGtITG1WbFhTQmZTX3ZEQTBJa2R3OHVOd3ViOGFRc05VWVZVSDVleTZURjAxT2hUTWQ0WHcwZndyQzdrRE8yTGs?oc=5",
-          "published_at": "2026-12-31T09:47:23+00:00"
+          "title": "수출 1.2조 달러 육박...'세계 4강' 눈앞 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFMkVEcTdZTHhlRldxS09iSkJHOXdTRmVnd1N3c0c2dHJ0a2Q3YVRaMngxeEZueXVvSC01WmYtYU5SblEzWlBOWjdibUdPTnZ3RDFqaVNTa1hDSE1WZEE?oc=5",
+          "published_at": "2027-01-01T09:47:00+00:00"
         },
         {
-          "title": "석유 최고가격, 휘발유 1월1일부터 해제…수출제한도 - 에너지신문",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1abFVkVzJBcHp6Vms0dUt1WHQ3YkFzeHpsRWZwaE45VjFSdGNYaFpTQnRNRVVWUWN1c2MxWk1qTGdlYWUxRnZVRUpyVTQ1RlBRYnZ4Ym5TZnBUM1VnMjZzWFhlaVFTdTRvUE8tTVRDNWY?oc=5",
-          "published_at": "2026-12-31T09:20:48+00:00"
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
         },
         {
-          "title": "“대만은 중국”이라더니…‘무기 수출 신속법’에 서명한 트럼프 - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOWNqZWJndzZ3WHBCRHpocVI5LTluMndjQ3hwNnE5eHNJTEw0NUNJTDBjNC1CYTFfVng3LVJCbHFkVkJoc3ZOYVFrdFFoODFGVlHSAVNBVV95cUxPUjBiSmJ5V21XWHJWVEctNGpOSERNVGIydkZzTExQazl6WEZDUG11RG1xR2ZQVWo3TEkwdEEwYnZWdXlpREE3M3laVzFOR0tRTlk0TQ?oc=5",
-          "published_at": "2026-12-31T09:00:13+00:00"
+          "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+          "published_at": "2027-01-01T08:43:19+00:00"
         },
         {
-          "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
-          "published_at": "2026-12-31T08:49:05+00:00"
+          "title": "韓 수출 1조2000억달러 육박···반도체 앞세워 세계 4위 눈앞 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySFBVcWlrYktiSFlCVm1maDhWc2dyTjd6ZldocFlYOUVmVGlwQ2RUYXBqSlN5WVdPRmQ4X3Z2QU1XZXZmQ3FqQ0w2OW4tdnZMM2lwckNmWTI2QlN3OUdETF9BR3NXZ2hpeUE?oc=5",
+          "published_at": "2027-01-01T08:40:30+00:00"
         },
         {
-          "title": "김정관 \"수출 1조 달러, 국민이 체감토록 정책 펴겠다\" - 한국일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWNFB0ejF5WGh6MmJtVk5lLXpyTkppNDFodXhmNVVYRENSeXA0bUJnZmRkUnJ6LXo3NW1oLVZDSmRJQ2NWTzh3TUpWQlF2c0FXNEVuU0lseDY0TVhNSWtpelpjUURVQVBmQW9TV3lR0gFzQVVfeXFMTzJyNVpMZ25pX21NZGJ5WkwtSlplQXlwSmRfRU51VC00TnJYOWFYSV9iZ3BLeERWQWkwSUVHYXM0RVJKVXVid1ZrcXZuVElUZnVvLWp1THJlbGxVSFRnakxiRG9KeFZCV0hPam10STc4MWt3QQ?oc=5",
-          "published_at": "2026-12-31T08:49:00+00:00"
+          "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOW4ySWVfWUxyQjB2WGF6SXpfRjBzZlNzcGJ1cndzSzloNElDdXNUeDE0TFpSTl9FNjhTeG9ZcWVmQUpxSHJMYzF0SThCbGJrZ1E?oc=5",
+          "published_at": "2027-01-01T08:25:19+00:00"
         }
       ]
     },
     {
-      "keyword": "물가",
-      "score": 147.98,
+      "keyword": "세계",
+      "score": 158.39,
       "articles": [
         {
-          "title": "[데일리 경제 분석] (12월 31일) 물가 다시 고개 들고 월세 시장 커졌다…새해 경제, 성장의 온기를 가계와 중소기업에 돌릴 수 있을까 - 미디어피아",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aRkZkZDJUWDZwOFROc29Zc2g5TVVERTZydi1kNlRXaXdOZ2JBMDFGeDl3MFQzZGVQZTNOZ3dvb3JhbEdTdGdSRnR6eGZ1VlU3Y0F2V01weGhtd1VxTjB6UFBnTmIxdHF5NEN2MTZ3?oc=5",
-          "published_at": "2026-12-31T09:57:47+00:00"
+          "title": "2027년 세계 경제를 뒤흔들 안보와 경제, 두 마리 토끼를 잡아야 - M이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QX0ZzLXpDZkNVd0o4RlY4S1ZxY0RHelZmNTNtOUo1Q2dkbEs2ZkhLNTRualE3eGhVeHpYM084eVpSOFZtVWs4QmMzVC1YR3Q5c1lGckxjYmJxUU9qTW1FcEROR21jVWs?oc=5",
+          "published_at": "2027-01-01T09:53:11+00:00"
         },
         {
-          "title": "물가 못 잡은 연준…새해 벽두부터 금리 인상 예고 - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJDd2dLUVJFRlc2eTlhNW1lOEQtdmhyQUtEd29kYzlsQmZSblJGMmloVDBJOXRRYXVBNGVMazRxY3lXaWRLM2ZWaGFYblBYY0RRRm1saDR2aHpyX2pMRm5TNmpWT3JXVXdnVERNZmRRWTVpRFdnVlVBbktKX1c3QQ?oc=5",
-          "published_at": "2026-12-31T09:26:59+00:00"
+          "title": "수출 1.2조 달러 육박...'세계 4강' 눈앞 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFMkVEcTdZTHhlRldxS09iSkJHOXdTRmVnd1N3c0c2dHJ0a2Q3YVRaMngxeEZueXVvSC01WmYtYU5SblEzWlBOWjdibUdPTnZ3RDFqaVNTa1hDSE1WZEE?oc=5",
+          "published_at": "2027-01-01T09:47:00+00:00"
         },
         {
-          "title": "물가 3%·실업률 4%에도 베팅…월가, 경제전망도 사고판다 - 마켓인",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZ2Y1OVh0S3FNVmtibXFYMnpqcU5wcmVPOUZRNnVPR3U0UGJaMWhYdndnOU50MnhEZXI3a0RaNGRTaVY0Vk5KTGl0WXg2QUV3RkxZQWtOSGoxb1dfS3ctMjBSNHZoUDFNVF9FSEdIXzlKVFk?oc=5",
-          "published_at": "2026-12-31T09:19:53+00:00"
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
         },
         {
-          "title": "근원물가 상승률 3%대 회귀…“경계심 갖고 점검할 것” - 에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jemRmNEJTMENqVGZ0Vjd3T0t0Nk82Skp2Y3hVTllUUW5pYVc4Y1JiZmt3WGtGbmJjUGQ4cFhBblJScWtEWWZXaFZNQTVlZzJ0NmJjeWZuMkZSUllrTFhGcXRnbw?oc=5",
-          "published_at": "2026-12-31T08:47:39+00:00"
+          "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+          "published_at": "2027-01-01T08:43:19+00:00"
         },
         {
-          "title": "작년 물가 2.7%↑…3년래 최고 - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0xNWlpvcHlNU1dOVW5nTmxfT0NVbTlQUHdmRjlkOGhaSm01cEhuZVJ6VVRRUWlsdEVGZHQ4YXV6LTAyZ1lvRTVwdDRtVmZ0WEhraHB3TXV3dw?oc=5",
-          "published_at": "2026-12-31T08:28:59+00:00"
+          "title": "韓 수출 1조2000억달러 육박···반도체 앞세워 세계 4위 눈앞 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySFBVcWlrYktiSFlCVm1maDhWc2dyTjd6ZldocFlYOUVmVGlwQ2RUYXBqSlN5WVdPRmQ4X3Z2QU1XZXZmQ3FqQ0w2OW4tdnZMM2lwckNmWTI2QlN3OUdETF9BR3NXZ2hpeUE?oc=5",
+          "published_at": "2027-01-01T08:40:30+00:00"
         }
       ]
     },
     {
-      "keyword": "올해",
-      "score": 117.56,
+      "keyword": "최대",
+      "score": 136.91,
       "articles": [
         {
-          "title": "마지막 날 원/달러 환율 1,325.9원…올해 상고하저 '출렁' - SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmVkRiOGpKbm5JbU5IVy0wQWVVZ0Zvc3hXZm8xblJqaUNNaFk1amFKVVlSbU52NTM0UWpvQTBoN1VJNU93RU1RRm94NzBCU0daalBMQVBQazdLYTRiZjhQNWxaOFI5Ujd1Mmc?oc=5",
-          "published_at": "2026-12-31T09:25:56+00:00"
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
         },
         {
-          "title": "올해 물가 2.7% 상승‥3년 만에 가장 높아 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1VFBkZXNRMFhZYW5nazMyNGZ0R2k1UlZPWi11VHRWbGNWOHNTX1NWMjVWOE1WUUFsRnRvcHB1X3NnMnlvWXlGdThETHhGNmt6NmlHcnhPN092UV9nSHdLcEZHMFNtMmR6dzFZNUpqM0lmcVRlWW9DMDd30gF6QVVfeXFMT2lxVHVsdnB1emYwaFQ2TENEbE9LaGhJSXFGakpWdTlqRDI0dWNpMDlOU0hiSFZJNldvbzhvOHdvRjB1UWM5cmY0ZXdURDlRcmxxY1drbEhTNnBjMVdMTmFuUWUzdGNIT0ZjY09jeHA3WERnUUpvejgxa1E?oc=5",
-          "published_at": "2026-12-31T08:04:36+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
+          "published_at": "2027-01-01T08:20:44+00:00"
         },
         {
-          "title": "국고채 금리 일제히 보합 …3년물 올해 56bp 상승 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yX2ZsX001WVJ4ajZwRTVETk9reHE0QUN1Tk9aS2ZqOXlzeXJMS2ZHemFNakdHeGZsTnRFRUpOdWxJODRSQ005am1aMXUzNVJ0ZVE?oc=5",
-          "published_at": "2026-12-31T07:52:02+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOaG1ZNV9IRzFhY1RBRTBHZXExQlpOMUhramE0SExQZGJnTXh2WUQ2RGtkSUVTX085UkZrZkdKQ2FQcHVtNllGLWgzYVlrY1AzUlRaWkZSUDNaWDlRNkl0clVn?oc=5",
+          "published_at": "2027-01-01T08:20:00+00:00"
         },
         {
-          "title": "[D-DAY] 올해 소비자물가 2.7% 3년 만에 최고! 오늘 밤 23:30 전 내 돈 0원으로 장바구니 채우는 고향사랑기부제 위기브 - 고향사랑기부제 위기브",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVFgySWQycmJqWEJNMFBpblBDTXlkTzJ6aVVZcGFhZFRObVVjaWVxZ1FieW9PbzE3cFJybzQxUHA3Q21XUTlkVm11Yk9kTmtMeHVyMDBR?oc=5",
-          "published_at": "2026-12-31T07:35:11+00:00"
+          "title": "지난해 수출 1조 1,931억 달러로 역대 최대…세계 4위 전망 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Fd1dJLUYzZ05DMS1aVmJXSEJSWDlHZWthV3YxV2IwX0IzTFlVblNUbE1HaUNkd2JQX0ZLRTc4M3JrU1JoT2RYODg1Zlh5M3VpQ0RUVW96UkhPUUVLS09ZcnZuU1ZPdw?oc=5",
+          "published_at": "2027-01-01T08:05:00+00:00"
         },
         {
-          "title": "北 \"상원시멘트, 올해 증산목표 달성\" - SPN 서울평양뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wRG1BYlA5azVPNTFjVklNQ1dFNzdsVHdzeG9oMzhtQncwMHVTdUFJd2JYMkNhMFhfQll3S01YX1ZMWjc4dXZrTVNacFhsV2JpUk1JQUVmRlhYZ1BwZFhpeVhJMmdfWnI4eE1N?oc=5",
-          "published_at": "2026-12-31T07:28:00+00:00"
+          "title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5",
+          "published_at": "2027-01-01T08:02:00+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "달러",
+      "score": 135.27,
+      "articles": [
+        {
+          "title": "수출 1.2조 달러 육박...'세계 4강' 눈앞 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFMkVEcTdZTHhlRldxS09iSkJHOXdTRmVnd1N3c0c2dHJ0a2Q3YVRaMngxeEZueXVvSC01WmYtYU5SblEzWlBOWjdibUdPTnZ3RDFqaVNTa1hDSE1WZEE?oc=5",
+          "published_at": "2027-01-01T09:47:00+00:00"
+        },
+        {
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
+        },
+        {
+          "title": "2027년 추가 금리 인상 우려에 비트코인 5만 달러 아래 머물러 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTXR3UklnOTRIRlIyb1l4ZjJJR3FmeEVscjZ4cEVQS0hsZDdfVkp6UDdVZFlTNWtqX3ViaTlRRkhDZ0lwTlVINHExN2FzdlNFTDd3VjRWTEhScExScGVqNDJFcEZlQnl2X2FCLWl2VXVCcDQ?oc=5",
+          "published_at": "2027-01-01T08:52:00+00:00"
+        },
+        {
+          "title": "韓 수출 1조2000억달러 육박···반도체 앞세워 세계 4위 눈앞 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySFBVcWlrYktiSFlCVm1maDhWc2dyTjd6ZldocFlYOUVmVGlwQ2RUYXBqSlN5WVdPRmQ4X3Z2QU1XZXZmQ3FqQ0w2OW4tdnZMM2lwckNmWTI2QlN3OUdETF9BR3NXZ2hpeUE?oc=5",
+          "published_at": "2027-01-01T08:40:30+00:00"
+        },
+        {
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
+          "published_at": "2027-01-01T08:20:44+00:00"
+        }
+      ]
+    },
+    {
+      "keyword": "4위",
+      "score": 122.16,
+      "articles": [
+        {
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
+        },
+        {
+          "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+          "published_at": "2027-01-01T08:43:19+00:00"
+        },
+        {
+          "title": "韓 수출 1조2000억달러 육박···반도체 앞세워 세계 4위 눈앞 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySFBVcWlrYktiSFlCVm1maDhWc2dyTjd6ZldocFlYOUVmVGlwQ2RUYXBqSlN5WVdPRmQ4X3Z2QU1XZXZmQ3FqQ0w2OW4tdnZMM2lwckNmWTI2QlN3OUdETF9BR3NXZ2hpeUE?oc=5",
+          "published_at": "2027-01-01T08:40:30+00:00"
+        },
+        {
+          "title": "지난해 수출 1조 1,931억 달러로 역대 최대…세계 4위 전망 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Fd1dJLUYzZ05DMS1aVmJXSEJSWDlHZWthV3YxV2IwX0IzTFlVblNUbE1HaUNkd2JQX0ZLRTc4M3JrU1JoT2RYODg1Zlh5M3VpQ0RUVW96UkhPUUVLS09ZcnZuU1ZPdw?oc=5",
+          "published_at": "2027-01-01T08:05:00+00:00"
+        },
+        {
+          "title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5",
+          "published_at": "2027-01-01T08:02:00+00:00"
         }
       ]
     },
     {
       "keyword": "금리",
-      "score": 109.74,
+      "score": 111.87,
       "articles": [
         {
-          "title": "우크라이나 중앙은행, 기준금리 16.5% 동결 - 토큰포스트",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95UTVWQ3FnNG0zWGpZbElPOUFEaE9mZW9Rdm1EeWYxYk01Z2dSOGdFcnprandiazJqRjVWc0E5STNwZHNCNEJEVWNZRlJueXkxSWhaSXZpWdIBXEFVX3lxTE1RWDhjOFlfd0ZnR09kTlFyRVY1cE5hN1ZpbG1Pb3lxRzY5UmVFT3FIYjBkbUg4Zjg2bFZLWHljaDcxc0xhbDMtS2FWekZsckdSZzd1cUMwdHhqUFBC?oc=5",
-          "published_at": "2026-12-31T09:54:41+00:00"
+          "title": "[금리·물가 예측] 영란은행 4월 동결 확률 39%…하루 새 17%p 하락 - 코인리더스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42eHp0aEpqWkhUbjZWRHFMTkNFN3pFWlVwNk1tUHNJRjlneVlQbFBvMTl3WTVPbGlBRFdYYVRuc3g1TGNIMi1FNEJR?oc=5",
+          "published_at": "2027-01-01T10:05:09+00:00"
         },
         {
-          "title": "코스피, 금리·유가·AI 속도 조절론 부담 속 보합권 등락(종합) - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdUJKSkRPNmVEWXBxQWdNV0piLXFPSjNUUEVvaExqRFZqSzdlSC1QNzgxdEpMcTJQSUdmeEtvbVo1YkV1LVZTZFRaQmExVmQ4N1E?oc=5",
-          "published_at": "2026-12-31T09:47:22+00:00"
+          "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUTZubU1ZNlZfT184emVuZXQ4bkdLZEN3N1Foam90SnZpaTNmMkdfaUtvUEZOVGwzNGdIczhRV1A3ejd5eVNsVXR6aEU5M2hVNlFZRFJndUlRZw?oc=5",
+          "published_at": "2027-01-01T09:02:16+00:00"
         },
         {
-          "title": "물가 못 잡은 연준…새해 벽두부터 금리 인상 예고 - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJDd2dLUVJFRlc2eTlhNW1lOEQtdmhyQUtEd29kYzlsQmZSblJGMmloVDBJOXRRYXVBNGVMazRxY3lXaWRLM2ZWaGFYblBYY0RRRm1saDR2aHpyX2pMRm5TNmpWT3JXVXdnVERNZmRRWTVpRFdnVlVBbktKX1c3QQ?oc=5",
-          "published_at": "2026-12-31T09:26:59+00:00"
+          "title": "2027년 추가 금리 인상 우려에 비트코인 5만 달러 아래 머물러 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTXR3UklnOTRIRlIyb1l4ZjJJR3FmeEVscjZ4cEVQS0hsZDdfVkp6UDdVZFlTNWtqX3ViaTlRRkhDZ0lwTlVINHExN2FzdlNFTDd3VjRWTEhScExScGVqNDJFcEZlQnl2X2FCLWl2VXVCcDQ?oc=5",
+          "published_at": "2027-01-01T08:52:00+00:00"
         },
         {
-          "title": "치솟던 금리 꺾였다…판 바뀐 회사채 연초효과 - 마켓인",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZmZidGxxejh1ZG9hYnlrSFAyeUJjaE5mVTdFcjB5aDdrQlBnVnVKdDJoa0NsZEplMFpzVm82WVM1Q1JOYW1tdHNzdmNmVDRXLVEtUy03VEp3ZFFFcWVXRmN4UVJiS2dTekNZbzR6U3R1QQ?oc=5",
-          "published_at": "2026-12-31T09:05:12+00:00"
+          "title": "기업 체감경기 두 달째 악화...중소기업 대출금리 상승 - 팩트공감",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HSjBvdHp1ZkZ5NmRBcko4UG1DY2htdDBIZzRqODZEdmRyVU9CaFlBYUd5WnZORTJ6eFprTng1VEwyUk5ZR29maldzdTBnOFU2c0VrNFRfeWJIS0xiUWE0VkRzdURuNTFs?oc=5",
+          "published_at": "2027-01-01T08:47:23+00:00"
         },
         {
-          "title": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도 - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1McFNUdDh2eWdBNHZfSTg1aGh1WF9NNGhRVTVuVGdSN2U3TWtrS0pzZ2g2WElVTC1CLUN5MDJCbk5rcTVWRmZQUVowa24zNkpOa2fSAVNBVV95cUxOU19qbTRqUUE2ZUo5R29RZl9IbHBZY0Y4WnhCUHFHbUttM2hiaU9pZkRTZ05qLWhrNlBXbU1LUHhweF82WHlKLUNiU0NOZHRld1MyUQ?oc=5",
-          "published_at": "2026-12-31T08:38:45+00:00"
+          "title": "10년간 연말 금리 전망과 수익 상관관계 - 신동아",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YSEJQdm1HN3phb1pwR1hJSjZWdVZCcmVHT3IyTGlfa0lrLTlvdkFWUmN3OEhGUjRGcVpCVVNya0syUUkxbGJObTZZZjFxREIwMU9pSnVVa2Nqc3VfSFNpV200am96UVVR?oc=5",
+          "published_at": "2027-01-01T08:00:02+00:00"
         }
       ]
     },
     {
-      "keyword": "내년",
-      "score": 101.29,
+      "keyword": "반도체",
+      "score": 109.67,
       "articles": [
         {
-          "title": "수출로 버텨온 중국 경제…내년 '4% 성장' 방어전 [차이나 워치] - 한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWXJLRWE3dU01UWZPbWVEZkZCX21VS1ZfWTJOWkQ3Vm5ROGJ0TDdpU2thYllLeFY4NGJEVFBjaVVzTjVaUWZBZWs1aEw1Z3EwMzNlSHZGU2N2dw?oc=5",
-          "published_at": "2026-12-31T08:49:05+00:00"
+          "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+          "published_at": "2027-01-01T08:43:19+00:00"
         },
         {
-          "title": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도 - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1McFNUdDh2eWdBNHZfSTg1aGh1WF9NNGhRVTVuVGdSN2U3TWtrS0pzZ2g2WElVTC1CLUN5MDJCbk5rcTVWRmZQUVowa24zNkpOa2fSAVNBVV95cUxOU19qbTRqUUE2ZUo5R29RZl9IbHBZY0Y4WnhCUHFHbUttM2hiaU9pZkRTZ05qLWhrNlBXbU1LUHhweF82WHlKLUNiU0NOZHRld1MyUQ?oc=5",
-          "published_at": "2026-12-31T08:38:45+00:00"
+          "title": "韓 수출 1조2000억달러 육박···반도체 앞세워 세계 4위 눈앞 - 서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySFBVcWlrYktiSFlCVm1maDhWc2dyTjd6ZldocFlYOUVmVGlwQ2RUYXBqSlN5WVdPRmQ4X3Z2QU1XZXZmQ3FqQ0w2OW4tdnZMM2lwckNmWTI2QlN3OUdETF9BR3NXZ2hpeUE?oc=5",
+          "published_at": "2027-01-01T08:40:30+00:00"
         },
         {
-          "title": "이형일 “경제성장률 3.8% 전망…내년엔 양극화 극복 정조준” - 브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fQ2FZdkRSXzU2UTMxZWpOd0h4SVNKT0lBNkhPa1FmWEVsbnNNNWxmbEV4MkJCZWRFOEhudE9ia1BELTlJczhQdDBYRWZ5eXZvSk9yZzJvWU42QQ?oc=5",
-          "published_at": "2026-12-31T08:05:00+00:00"
+          "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNOW4ySWVfWUxyQjB2WGF6SXpfRjBzZlNzcGJ1cndzSzloNElDdXNUeDE0TFpSTl9FNjhTeG9ZcWVmQUpxSHJMYzF0SThCbGJrZ1E?oc=5",
+          "published_at": "2027-01-01T08:25:19+00:00"
         },
         {
-          "title": "물가 넉 달 만에 반등…내년에도 고금리 이어질 듯 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56UlMtVEFacGhDYVpDTWdVSkRLNHU1NzBBcTBCNUotQm5kTi1vNFJkczV6Q0Zaei03TXh1MFdoeTFNVkxCYnh2OFdWTlZJclppSlE?oc=5",
-          "published_at": "2026-12-31T07:38:09+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
+          "published_at": "2027-01-01T08:20:44+00:00"
         },
         {
-          "title": "[경제쏙] 내년 주도주는 '보안' 분야?‥옥석 가리기 미리 따져보니‥ - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zT0FXR3d0Mmoydzk1OTNMOGdQZDZndEtpZi1BYldYb1BtamxldzRORjlCV0pvM1ZSNm5UQldJR1lvUGo5OTZqSU9xTVZlSnZ5R1N4RDc3T1g5cVk4X0RlYU1TOU1tYkp3QTR3NmhEa2RZT2d5VjhHSGZR0gF6QVVfeXFMT21IS2JiWVRqWGQxakhEdnQ1QXNtb0tIRU5uaWlNakNJUjc3SjRvT216N2JJUDR3UUp5c2F2Y2dJZGV4NE53NUo4ZFRWU0x0ZjRVT0txbnlxUGRLS2JGc0FGWGxVaDBvMmJDcmY2bFU3dTc5aURSY1lieUE?oc=5",
-          "published_at": "2026-12-31T06:45:37+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOaG1ZNV9IRzFhY1RBRTBHZXExQlpOMUhramE0SExQZGJnTXh2WUQ2RGtkSUVTX085UkZrZkdKQ2FQcHVtNllGLWgzYVlrY1AzUlRaWkZSUDNaWDlRNkl0clVn?oc=5",
+          "published_at": "2027-01-01T08:20:00+00:00"
         }
       ]
     },
     {
-      "keyword": "만에",
-      "score": 97.25,
+      "keyword": "역대",
+      "score": 108.3,
       "articles": [
         {
-          "title": "작년 물가상승률 2.7% … 3년 만에 최대폭 상승 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaldyUXh4RWtJSzJEWnl4NTZTd0J2d0g2eG43MmlyZXh5VU81RUtsMkt6MUxXWlhNTHpOYU83bjgxVVhzZk5IMUhMOFRiVGI4c0E?oc=5",
-          "published_at": "2026-12-31T08:08:53+00:00"
+          "title": "수출 1조1931억 달러 ‘역대 최대’…사상 첫 세계 4위 전망 - 더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeGR2SjJwYUk5LTV6QlRkRDdNeXBpSWlwUTVhbGE0UlBLcUpVZnpFcXJ6LUluQUVvSmV1NGQyaWxXUFM1empqSDhGUWdKWGtWSWc?oc=5",
+          "published_at": "2027-01-01T09:02:00+00:00"
         },
         {
-          "title": "올해 물가 2.7% 상승‥3년 만에 가장 높아 - MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1VFBkZXNRMFhZYW5nazMyNGZ0R2k1UlZPWi11VHRWbGNWOHNTX1NWMjVWOE1WUUFsRnRvcHB1X3NnMnlvWXlGdThETHhGNmt6NmlHcnhPN092UV9nSHdLcEZHMFNtMmR6dzFZNUpqM0lmcVRlWW9DMDd30gF6QVVfeXFMT2lxVHVsdnB1emYwaFQ2TENEbE9LaGhJSXFGakpWdTlqRDI0dWNpMDlOU0hiSFZJNldvbzhvOHdvRjB1UWM5cmY0ZXdURDlRcmxxY1drbEhTNnBjMVdMTmFuUWUzdGNIT0ZjY09jeHA3WERnUUpvejgxa1E?oc=5",
-          "published_at": "2026-12-31T08:04:36+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
+          "published_at": "2027-01-01T08:20:44+00:00"
         },
         {
-          "title": "물가 넉 달 만에 반등…내년에도 고금리 이어질 듯 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56UlMtVEFacGhDYVpDTWdVSkRLNHU1NzBBcTBCNUotQm5kTi1vNFJkczV6Q0Zaei03TXh1MFdoeTFNVkxCYnh2OFdWTlZJclppSlE?oc=5",
-          "published_at": "2026-12-31T07:38:09+00:00"
+          "title": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박 - 미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOaG1ZNV9IRzFhY1RBRTBHZXExQlpOMUhramE0SExQZGJnTXh2WUQ2RGtkSUVTX085UkZrZkdKQ2FQcHVtNllGLWgzYVlrY1AzUlRaWkZSUDNaWDlRNkl0clVn?oc=5",
+          "published_at": "2027-01-01T08:20:00+00:00"
         },
         {
-          "title": "[D-DAY] 올해 소비자물가 2.7% 3년 만에 최고! 오늘 밤 23:30 전 내 돈 0원으로 장바구니 채우는 고향사랑기부제 위기브 - 고향사랑기부제 위기브",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVFgySWQycmJqWEJNMFBpblBDTXlkTzJ6aVVZcGFhZFRObVVjaWVxZ1FieW9PbzE3cFJybzQxUHA3Q21XUTlkVm11Yk9kTmtMeHVyMDBR?oc=5",
-          "published_at": "2026-12-31T07:35:11+00:00"
+          "title": "지난해 수출 1조 1,931억 달러로 역대 최대…세계 4위 전망 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Fd1dJLUYzZ05DMS1aVmJXSEJSWDlHZWthV3YxV2IwX0IzTFlVblNUbE1HaUNkd2JQX0ZLRTc4M3JrU1JoT2RYODg1Zlh5M3VpQ0RUVW96UkhPUUVLS09ZcnZuU1ZPdw?oc=5",
+          "published_at": "2027-01-01T08:05:00+00:00"
         },
         {
-          "title": "올해 소비자물가 2.7% 상승…고유가·반도체 가격 급등에 3년 만에 최고 - 매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4dlN1dW0zUl91QkdkWTFqeGRtcVpTYm1vbS1GaDFDNGtuSlIwaVQwbVQ5YnMyZEZnZHRCTEQxUUl0VUEwei1sbzR0eHhJazEtMHF5OU1sN203OVVIY0hXYnk0YzY?oc=5",
-          "published_at": "2026-12-31T07:15:34+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "FOMC",
-      "score": 87.81,
-      "articles": [
-        {
-          "title": "세헤 추가 금리 인상 등 긴축 기조 돌입한다.... 12월 FOMC, '빅스텝' 불씨도 살아남았다 - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVjBTMkJTQ1JoTjh0X3RSRWxpYVFfSXJxSXJEdlBQaTRBTk5iNkRiQUdONWdfQ2N0MXRsS1VLeXAtYVpEOG1yb1p6WWcwUnpiRzdSOG5SWTlkUQ?oc=5",
-          "published_at": "2026-12-31T06:10:37+00:00"
-        },
-        {
-          "title": "미국 Fed 1월 금리 인상 유력...FOMC 의사록 \"추가인상 의견다수\" - CNews",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUXRsbXZYSzFFREFhSVRCWjN6Nl9FU05adjZ0NWNzQ0Zvb3FLSHgtaXpwSWgzSk8tUHNRZWVBZ25CVVpTdEdIbE5CcG1ycFJGNzNob0lIOVFxMkdWZTUwdlRFWE5oYWZmbERIek14Sm1xQThKTHVR?oc=5",
-          "published_at": "2026-12-31T05:03:20+00:00"
-        },
-        {
-          "title": "12월 FOMC 의사록, 매파적 기류 재확인 - 위클리서울",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40djRQd0llUC1EY0Itc1lldGVNNGxGakdybkRSWFdackp4dmxnWU1UQjZiV09CQ096RzdDVGEzVFAxMFFEOVBiYnVHd0FadXhreERBWnpLR2dyQkdDVmdiY1VDNWl0YXQzYklVQw?oc=5",
-          "published_at": "2026-12-31T02:37:08+00:00"
-        },
-        {
-          "title": "뉴욕증시 사흘 연속 하락…12월 FOMC서 추가 금리인상 공감대 - SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tSE1qbmpJWDhYMmdmLVNiRjl5aWd6ajA2eHFxaGdtREFqSFdGb1VyMmotSTNwRU9uRGt1b0dVcTRYcXkxSUNBc1FFY3hGeUJiLTM40gFYQVVfeXFMUEg5enNoUG5KUUFtMFNrUzd6c1Zrc1Qyc253WnlHREJwUDM5bGlXQkRwWXF2NXJLOTZyM00yU2NfdkRuV2pXeVJIQjBDVjdpTEJGUURDZW83Vg?oc=5",
-          "published_at": "2026-12-31T02:27:00+00:00"
-        },
-        {
-          "title": "월가 전문가 \"FOMC, 생산성 향상을 인플레 위험으로 오판\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jRmZscHUyOTRZbEhIMnhzRFhyN1FwaUh3cGhHMEtOQ0x6RWZXMjN6cEdiU1NWTk1KeTRmaVJKb241eGp5MGhUWnpjZnhrRmQ3cUtZTEZqbGZqZzlLTTExR09nbFlra0R4WHVfR0J1Qks?oc=5",
-          "published_at": "2026-12-31T02:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "keyword": "연합뉴스",
-      "score": 87.44,
-      "articles": [
-        {
-          "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
-          "published_at": "2026-12-31T09:46:03+00:00"
-        },
-        {
-          "title": "[신년사] 이병선 속초시장 \"민생경제 회복과 삶의 질 향상 집중\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NcFljSUpyRmRQb3hXbjcyZEVXZ3JteFRsTGpQWWp6ck51OGNHSlNWNlJOU21Td0Z4azQtdmt4WFA4TmFqblVKVzh4c2Q5UjZNTkJYSVp4dy1UcGPSAWBBVV95cUxNNERmSDBSTllueHU3MjEyekk0WEhnYzFuQ0lveWhUMTdyYTJFeFJZZDM4T0FWbDZpUUNmLXh3Zk9aSFVzX2hzTWt0R29nOTFEY0ZONXhRVmtzR2Q1eGJfUU4?oc=5",
-          "published_at": "2026-12-31T08:38:57+00:00"
-        },
-        {
-          "title": "창원 단감말랭이 미국 첫 수출…1만2천봉 선적 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TczlLU3g3N1JnRU9QeGxWR3U0VVlxLWtrQThLeVNJZ1JFRHhROVJ2NmMzRnlCTkRHR2Q4ZzJEdnBOaWFKNWhGQ3RtV05YMXFXV1JfdEN6V3U4U1XSAWBBVV95cUxNVmNkNnNseE5STFFVS2xMYkRuZUpsbGNscXJOMzZnRzZkZXJNVzJqMkdfTGxjc2MxZEJBQ2gyTUlsakw0RWpmYzltRGt0RmZWVjItVTYwWE5PSHRxYjNoZ2U?oc=5",
-          "published_at": "2026-12-31T07:05:57+00:00"
-        },
-        {
-          "title": "[외환] 원/달러 환율 7.1원 내린 1,325.9원(15:30 기준가) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CSTJZTG1VcVQyZFptTEZLS2wzaGotOFBwNDNaUU5WSG9IcnJLQWNtNVlBVFVteDg5SmZzMWFFX19NRFktVzZLcDFXSEVVdkZQeTk2Qm56bDB2MGvSAWBBVV95cUxQTzZYT0U1MzBjZGpYbE04T25ZUXNGSEgzbC1pdHZyUE9OTUFiRDhLQkF0RlVvS3gyYjI2dmVRX0ZIbjlmendjMlI1aFMwSjNXdzh4NEprTTBLMVctN1QzV2c?oc=5",
-          "published_at": "2026-12-31T06:32:09+00:00"
-        },
-        {
-          "title": "[경제스냅] 서민금융진흥원, 신규 정책서민금융상품 명칭 공모 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZ0ZXRmlkc1pWWm9ROTlfTDM0NGhxMFpTMTcyQnRkZVlJMlBKWmZJTzhxYUhQdl9NUE5DYktOTWpYMU5FR0NsVlNZNDBLZ3Jnb25GUGtIdUhOVWfSAWBBVV95cUxPVkZINFFITG5WX09idnBrdzIzam1Kb1BKRS1mZWstQVRDeVBLMXhYM05OU0V0NW5mMFFHM3dXVmFWRmpxUmZZVVR4Nk9NN0IxZ01NY3FaRTNfT3FjTXdpSXc?oc=5",
-          "published_at": "2026-12-31T06:12:10+00:00"
+          "title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망 - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5",
+          "published_at": "2027-01-01T08:02:00+00:00"
         }
       ]
     }
